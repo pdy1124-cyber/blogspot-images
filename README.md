@@ -39,6 +39,20 @@ https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026
 python3 scripts/make_covers.py
 ```
 
+## Drive 미러 (매일 06:10 동기화)
+
+Google Drive `blogspot-images` 폴더(`pdy1124@gmail.com`, 폴더 ID `1eEQ5GWX-IC86zWKjjwNE17nBV95WNEzK`)의 표지·인포그래픽을 이 저장소로 매일 06:10 동기화합니다.
+
+| 항목 | 규칙 |
+| --- | --- |
+| 경로 | 파일명이 `YYYY-MM-DD`로 시작하면 `covers/YYYY-MM-DD/`, 날짜가 없으면 `covers/` 바로 아래 |
+| 파일명 | **드라이브 원본 이름·확장자 그대로**(변환·리네임 없음). URL이 드라이브 원본과 1:1로 맞습니다 |
+| 같은 이름·다른 내용 | 수정시각이 오래된 것부터 `_v1`, `_v2` … 접미사 |
+| 동기화 대장 | `MIRROR_MANIFEST.json` — 드라이브 file id·이름·md5·크기·저장 경로 |
+| 실행 | 대장의 md5와 저장소 파일 md5를 비교해 **신규·변경분만** 올립니다 |
+
+위 폴더 규칙 표의 `covers/YYYY-MM-DD/YYYY-MM-DD_blogNN-banner.jpg` 표기는 12-02 이전 수동 제작분(`scripts/make_covers.py` 산출물)의 규칙입니다. Drive에서 넘어온 미러 파일은 원본 이름·확장자를 유지합니다.
+
 ## 표지 사용 규칙
 
 - 티스토리: 대표이미지 + 본문 첫 이미지로 banner, `{{IMG_1}}` 자리에 infographic.

@@ -1,0 +1,1309 @@
+{
+ "source": {
+  "kind": "google_drive_folder",
+  "id": "1eEQ5GWX-IC86zWKjjwNE17nBV95WNEzK",
+  "name": "blogspot-images",
+  "account": "pdy1124@gmail.com"
+ },
+ "repo": "pdy1124-cyber/blogspot-images",
+ "path_rule": "드라이브 파일명이 YYYY-MM-DD로 시작하면 covers/YYYY-MM-DD/ 아래, 아니면 covers/ 바로 아래에 드라이브 원본 파일명 그대로 저장(확장자 변환 없음)",
+ "collision_rule": "같은 이름·다른 내용이면 수정시각 오래된 것부터 _v1, _v2 ... 접미사",
+ "generated_at": "2026-12-09T06:20:00+09:00",
+ "counts": {
+  "drive_files": 123,
+  "drive_unique_contents": 98,
+  "mirrored_entries": 122,
+  "already_present": 18,
+  "added_this_run": 104,
+  "repo_only_files": 9
+ },
+ "files": [
+  {
+   "drive_ids": [
+    "1FfksKjKmt1u2WeQ0JyjjPgZ9jgV3HTGG"
+   ],
+   "drive_name": "2026-11-18_blog69_banner.png",
+   "repo_path": "covers/2026-11-18/2026-11-18_blog69_banner.png",
+   "md5": "aca22e6f7095c2f19e44f80be1fa2052",
+   "size": 5857,
+   "modified": "2026-11-18T05:42:21.495Z"
+  },
+  {
+   "drive_ids": [
+    "1AYo_wi_Gp1zR-VSVUAaXyvQ9Di2ISw89"
+   ],
+   "drive_name": "2026-11-18_blog69_infographic.png",
+   "repo_path": "covers/2026-11-18/2026-11-18_blog69_infographic.png",
+   "md5": "cc5d23e2ae2a7de6250517707cb8dcb7",
+   "size": 95155,
+   "modified": "2026-11-18T05:42:24.273Z"
+  },
+  {
+   "drive_ids": [
+    "10V0n8iDPulFbMX8eOwdMZmz3eNm76jQo"
+   ],
+   "drive_name": "2026-11-18_blog70_banner.png",
+   "repo_path": "covers/2026-11-18/2026-11-18_blog70_banner.png",
+   "md5": "aca22e6f7095c2f19e44f80be1fa2052",
+   "size": 5857,
+   "modified": "2026-11-18T05:42:26.908Z"
+  },
+  {
+   "drive_ids": [
+    "1AmKr4_5qa_h9i7aGiFtyMlCfX9fgzq33"
+   ],
+   "drive_name": "2026-11-18_blog70_infographic.png",
+   "repo_path": "covers/2026-11-18/2026-11-18_blog70_infographic.png",
+   "md5": "fc7a3c96d09bbc4da6a775b90f067563",
+   "size": 88913,
+   "modified": "2026-11-18T05:42:29.645Z"
+  },
+  {
+   "drive_ids": [
+    "1eFxw3bOHw8LBRTwUnqcsP6GtrJxSrujw"
+   ],
+   "drive_name": "2026-11-18_blog71_banner.png",
+   "repo_path": "covers/2026-11-18/2026-11-18_blog71_banner.png",
+   "md5": "aca22e6f7095c2f19e44f80be1fa2052",
+   "size": 5857,
+   "modified": "2026-11-18T05:42:32.243Z"
+  },
+  {
+   "drive_ids": [
+    "1N1Zw4nMcAm95eJhXDFwUId-veuFvztvA"
+   ],
+   "drive_name": "2026-11-18_blog71_infographic.png",
+   "repo_path": "covers/2026-11-18/2026-11-18_blog71_infographic.png",
+   "md5": "ed19b3c941fef62d508cd52251bb9f91",
+   "size": 86337,
+   "modified": "2026-11-18T05:42:35.097Z"
+  },
+  {
+   "drive_ids": [
+    "14yfNh64RFgrDjCG5tzVUodLRDDy6Y-ic"
+   ],
+   "drive_name": "2026-11-19_blog72_banner.png",
+   "repo_path": "covers/2026-11-19/2026-11-19_blog72_banner.png",
+   "md5": "aca22e6f7095c2f19e44f80be1fa2052",
+   "size": 5857,
+   "modified": "2026-11-18T19:14:56.051Z"
+  },
+  {
+   "drive_ids": [
+    "1U1xO1oQhlV4jQeibt9_H85WkkX0hI2Vb"
+   ],
+   "drive_name": "2026-11-19_blog72_infographic.png",
+   "repo_path": "covers/2026-11-19/2026-11-19_blog72_infographic.png",
+   "md5": "07b2a890013c4453cc856211da635922",
+   "size": 80822,
+   "modified": "2026-11-18T19:14:58.643Z"
+  },
+  {
+   "drive_ids": [
+    "1fJMLSxjx1VfEPGQ_tWhudrBAGjUq42T3"
+   ],
+   "drive_name": "2026-11-19_blog73_banner.png",
+   "repo_path": "covers/2026-11-19/2026-11-19_blog73_banner.png",
+   "md5": "aca22e6f7095c2f19e44f80be1fa2052",
+   "size": 5857,
+   "modified": "2026-11-18T19:15:02.172Z"
+  },
+  {
+   "drive_ids": [
+    "1cRzBS7KqJGriEFSGHuyGIDJHOT40ibzP"
+   ],
+   "drive_name": "2026-11-19_blog73_infographic.png",
+   "repo_path": "covers/2026-11-19/2026-11-19_blog73_infographic.png",
+   "md5": "e72427a0548028f1bab0ae8783aaa929",
+   "size": 90809,
+   "modified": "2026-11-18T19:15:04.596Z"
+  },
+  {
+   "drive_ids": [
+    "13-cMNhComEtkI9DW86rCGUdBOz21ND8-"
+   ],
+   "drive_name": "2026-11-19_blog74_banner.png",
+   "repo_path": "covers/2026-11-19/2026-11-19_blog74_banner.png",
+   "md5": "aca22e6f7095c2f19e44f80be1fa2052",
+   "size": 5857,
+   "modified": "2026-11-18T19:15:07.086Z"
+  },
+  {
+   "drive_ids": [
+    "1cAafL2P93Dpkf8ZW2Di1CH-_gLt0kaYL"
+   ],
+   "drive_name": "2026-11-19_blog74_infographic.png",
+   "repo_path": "covers/2026-11-19/2026-11-19_blog74_infographic.png",
+   "md5": "5701b226d43a250c7563ba5bf8014cd4",
+   "size": 82449,
+   "modified": "2026-11-18T19:15:09.730Z"
+  },
+  {
+   "drive_ids": [
+    "1fUrUrC8KMDEAmLcxW_SBiV_9R-7IvLuY"
+   ],
+   "drive_name": "2026-11-20_blog75_banner.png",
+   "repo_path": "covers/2026-11-20/2026-11-20_blog75_banner_v1.png",
+   "md5": "8ca875610ed2b3de422be391c6f67726",
+   "size": 1489279,
+   "modified": "2026-11-19T19:13:39.999Z",
+   "note": "Drive에 같은 이름·다른 내용 파일이 있어 수정시각 순으로 2026-11-20_blog75_banner_v1.png 로 저장"
+  },
+  {
+   "drive_ids": [
+    "1AhYXcSMO14bp3SRsts1ChOd8esOw_v_g"
+   ],
+   "drive_name": "2026-11-20_blog75_banner.png",
+   "repo_path": "covers/2026-11-20/2026-11-20_blog75_banner_v2.png",
+   "md5": "aca22e6f7095c2f19e44f80be1fa2052",
+   "size": 5857,
+   "modified": "2026-11-19T19:21:10.138Z",
+   "note": "Drive에 같은 이름·다른 내용 파일이 있어 수정시각 순으로 2026-11-20_blog75_banner_v2.png 로 저장"
+  },
+  {
+   "drive_ids": [
+    "1FqUGsRywwAL4qW0TKY753ft28bGHW2G2"
+   ],
+   "drive_name": "2026-11-20_blog75_infographic.png",
+   "repo_path": "covers/2026-11-20/2026-11-20_blog75_infographic_v1.png",
+   "md5": "b8b2b34dca3c79a2eb52d1b6620ebe1f",
+   "size": 519268,
+   "modified": "2026-11-19T19:13:42.450Z",
+   "note": "Drive에 같은 이름·다른 내용 파일이 있어 수정시각 순으로 2026-11-20_blog75_infographic_v1.png 로 저장"
+  },
+  {
+   "drive_ids": [
+    "1m_k3CwP8jtZGM_oVTKjIyZg6KR-ltaXU"
+   ],
+   "drive_name": "2026-11-20_blog75_infographic.png",
+   "repo_path": "covers/2026-11-20/2026-11-20_blog75_infographic_v2.png",
+   "md5": "ac6901d8cad8145f34f7628540a072e1",
+   "size": 89818,
+   "modified": "2026-11-19T19:21:12.574Z",
+   "note": "Drive에 같은 이름·다른 내용 파일이 있어 수정시각 순으로 2026-11-20_blog75_infographic_v2.png 로 저장"
+  },
+  {
+   "drive_ids": [
+    "1_unjXbpAdqUP5AlGY4jv7RvV21YZOjwJ"
+   ],
+   "drive_name": "2026-11-20_blog76_banner.png",
+   "repo_path": "covers/2026-11-20/2026-11-20_blog76_banner.png",
+   "md5": "95ca535e7f2898c6986f14e30c23183c",
+   "size": 2233658,
+   "modified": "2026-11-19T19:13:45.328Z"
+  },
+  {
+   "drive_ids": [
+    "1-wdilREhbADgacJe4uUC4pYN_Q8Q5uhZ"
+   ],
+   "drive_name": "2026-11-20_blog76_infographic.png",
+   "repo_path": "covers/2026-11-20/2026-11-20_blog76_infographic.png",
+   "md5": "e67c01b3b58e8a88f62c5d556e27ebce",
+   "size": 434705,
+   "modified": "2026-11-19T19:13:47.453Z"
+  },
+  {
+   "drive_ids": [
+    "1mfSbRG11aNHpJbVjayCUv2sCDoweJetZ"
+   ],
+   "drive_name": "2026-11-20_blog77_banner.png",
+   "repo_path": "covers/2026-11-20/2026-11-20_blog77_banner.png",
+   "md5": "65215a0a566550e77a7ed3087d98b33e",
+   "size": 1495537,
+   "modified": "2026-11-19T19:13:49.951Z"
+  },
+  {
+   "drive_ids": [
+    "1Vmby8gH1s3exVEjzRSiNKdrERx8bGGbz"
+   ],
+   "drive_name": "2026-11-20_blog77_infographic.png",
+   "repo_path": "covers/2026-11-20/2026-11-20_blog77_infographic.png",
+   "md5": "6b2b66d8d4f70bdcf2eb4a7a57a4fe2a",
+   "size": 520598,
+   "modified": "2026-11-19T19:13:52.371Z"
+  },
+  {
+   "drive_ids": [
+    "1ogYQ0e-6T33aIkQM0KgObASWrK4JE7ZX"
+   ],
+   "drive_name": "2026-11-21_blog78_banner.png",
+   "repo_path": "covers/2026-11-21/2026-11-21_blog78_banner.png",
+   "md5": "2d226e8fd945c3e4a0f6cb4a456c75f7",
+   "size": 30131,
+   "modified": "2026-11-20T19:15:32.886Z"
+  },
+  {
+   "drive_ids": [
+    "1a95ezNS8gPthEysZGbps4kTl1zR6eWSA"
+   ],
+   "drive_name": "2026-11-21_blog78_banner_v2.png",
+   "repo_path": "covers/2026-11-21/2026-11-21_blog78_banner_v2.png",
+   "md5": "439624c1e2d65e5a6cde2b4375f7056d",
+   "size": 31262,
+   "modified": "2026-11-20T22:19:46.503Z"
+  },
+  {
+   "drive_ids": [
+    "13diOX74j4FtBnZ0--4mmX407MLkSqV4l"
+   ],
+   "drive_name": "2026-11-21_blog78_infographic.png",
+   "repo_path": "covers/2026-11-21/2026-11-21_blog78_infographic.png",
+   "md5": "aa5abb2ed39d9ecb556bc211f1b9c4ae",
+   "size": 92344,
+   "modified": "2026-11-20T19:15:35.211Z"
+  },
+  {
+   "drive_ids": [
+    "1asnHiF1efI5KgqkRxlWbN3Iz5c11FsZ0"
+   ],
+   "drive_name": "2026-11-21_blog78_infographic_v2.png",
+   "repo_path": "covers/2026-11-21/2026-11-21_blog78_infographic_v2.png",
+   "md5": "b3146d91b5832777043719b194d6e330",
+   "size": 90717,
+   "modified": "2026-11-20T22:19:45.712Z"
+  },
+  {
+   "drive_ids": [
+    "12Yis2rXVKuX9hxGJYYk9JpD3oUO1IABj"
+   ],
+   "drive_name": "2026-11-21_blog79_banner.png",
+   "repo_path": "covers/2026-11-21/2026-11-21_blog79_banner.png",
+   "md5": "cb295cc99ced4262ee842f9644f155b2",
+   "size": 30317,
+   "modified": "2026-11-20T19:15:37.613Z"
+  },
+  {
+   "drive_ids": [
+    "1cxVy3i_dtpZrTIoy6D7g2rXpF3D2iO0y"
+   ],
+   "drive_name": "2026-11-21_blog79_infographic.png",
+   "repo_path": "covers/2026-11-21/2026-11-21_blog79_infographic.png",
+   "md5": "80a5f4fa7c0ce10f868a872299e718cb",
+   "size": 88391,
+   "modified": "2026-11-20T19:15:40.125Z"
+  },
+  {
+   "drive_ids": [
+    "1W54TWcf2x1k39R7ZX16r9Fp8TUVDn-Ep"
+   ],
+   "drive_name": "2026-11-21_blog80_banner.png",
+   "repo_path": "covers/2026-11-21/2026-11-21_blog80_banner.png",
+   "md5": "66c4ffae9269b61279742a40f67a0435",
+   "size": 31851,
+   "modified": "2026-11-20T19:15:42.667Z"
+  },
+  {
+   "drive_ids": [
+    "1AS0CAMBVAJ7KbkILkAhTWMDPPPfV8XE9"
+   ],
+   "drive_name": "2026-11-21_blog80_infographic.png",
+   "repo_path": "covers/2026-11-21/2026-11-21_blog80_infographic.png",
+   "md5": "8f6e0e9d31de86c15a846479d0e5feb6",
+   "size": 86219,
+   "modified": "2026-11-20T19:15:45.165Z"
+  },
+  {
+   "drive_ids": [
+    "1u_AOuJK2zf5Hca8ohf1NAZknXNcwu_YY"
+   ],
+   "drive_name": "2026-11-22_blog81_banner.png",
+   "repo_path": "covers/2026-11-22/2026-11-22_blog81_banner.png",
+   "md5": "a4eb4321d9ad71c5c9d4102a546dd5c1",
+   "size": 29200,
+   "modified": "2026-11-21T19:14:45.139Z"
+  },
+  {
+   "drive_ids": [
+    "1JhtROeCxTeiYcUV98ANATYZCm4KKImj7"
+   ],
+   "drive_name": "2026-11-22_blog81_checklist.png",
+   "repo_path": "covers/2026-11-22/2026-11-22_blog81_checklist.png",
+   "md5": "43a769c151042ebb9c78a0c9a48e8680",
+   "size": 67204,
+   "modified": "2026-11-21T19:14:47.520Z"
+  },
+  {
+   "drive_ids": [
+    "1clybW6YPjC2n6zyE3IgXUf4XPcY-aCgb"
+   ],
+   "drive_name": "2026-11-22_blog81_infographic.png",
+   "repo_path": "covers/2026-11-22/2026-11-22_blog81_infographic.png",
+   "md5": "28131e1e902bb89103129a5993cf90eb",
+   "size": 99848,
+   "modified": "2026-11-21T19:14:49.749Z"
+  },
+  {
+   "drive_ids": [
+    "1zJIN4aVNMfPYQgG2oZiS8VnYh-phuDOS"
+   ],
+   "drive_name": "2026-11-22_blog82_banner.png",
+   "repo_path": "covers/2026-11-22/2026-11-22_blog82_banner.png",
+   "md5": "22c5ecec689bdf4836a28510c3a5e1f4",
+   "size": 28537,
+   "modified": "2026-11-21T19:14:52.073Z"
+  },
+  {
+   "drive_ids": [
+    "1ovaJuaYCmL323Qv4iZFd_LgwT5QXosrm"
+   ],
+   "drive_name": "2026-11-22_blog82_checklist.png",
+   "repo_path": "covers/2026-11-22/2026-11-22_blog82_checklist.png",
+   "md5": "1f3f0849958d34c7bf3b67d64bf15333",
+   "size": 56514,
+   "modified": "2026-11-21T19:14:54.484Z"
+  },
+  {
+   "drive_ids": [
+    "1QaH6pXUe9UuTBVlbHQFBZ9T2HWWEhO5D"
+   ],
+   "drive_name": "2026-11-22_blog82_infographic.png",
+   "repo_path": "covers/2026-11-22/2026-11-22_blog82_infographic.png",
+   "md5": "2f76e98ffaaec2e0a0db0ed29a603e52",
+   "size": 94514,
+   "modified": "2026-11-21T19:14:56.685Z"
+  },
+  {
+   "drive_ids": [
+    "1sPomhx-GwwY1f5ubq4SFY0vIPDWxulUP"
+   ],
+   "drive_name": "2026-11-22_blog83_banner.png",
+   "repo_path": "covers/2026-11-22/2026-11-22_blog83_banner.png",
+   "md5": "53deabcd62472e39782dd8199098c941",
+   "size": 35377,
+   "modified": "2026-11-21T19:14:58.872Z"
+  },
+  {
+   "drive_ids": [
+    "1SQLM1mb4ubOeld-yZ-z56468Ci8bEh2y"
+   ],
+   "drive_name": "2026-11-22_blog83_checklist.png",
+   "repo_path": "covers/2026-11-22/2026-11-22_blog83_checklist.png",
+   "md5": "1d13b15ace088c983a017225de90e6f1",
+   "size": 55293,
+   "modified": "2026-11-21T19:15:01.025Z"
+  },
+  {
+   "drive_ids": [
+    "1BV94MUvUcJ0dE8tT3X8rYnDI3IY8Cj06"
+   ],
+   "drive_name": "2026-11-22_blog83_infographic.png",
+   "repo_path": "covers/2026-11-22/2026-11-22_blog83_infographic.png",
+   "md5": "f0dbed7a179512fc94b38092bacf904e",
+   "size": 97579,
+   "modified": "2026-11-21T19:15:03.233Z"
+  },
+  {
+   "drive_ids": [
+    "1gfE7zYcx0434qED1DSF6-Q-HOkHB3vz-"
+   ],
+   "drive_name": "2026-11-23_blog84_banner.png",
+   "repo_path": "covers/2026-11-23/2026-11-23_blog84_banner.png",
+   "md5": "1822c0dcbc8b22886f9fd0273e311b55",
+   "size": 29142,
+   "modified": "2026-11-22T19:17:32.794Z"
+  },
+  {
+   "drive_ids": [
+    "1OTJR2cVL6PjpG2pebzi8IPXV2o5eL_E3"
+   ],
+   "drive_name": "2026-11-23_blog84_checklist.png",
+   "repo_path": "covers/2026-11-23/2026-11-23_blog84_checklist.png",
+   "md5": "112c48f3b1b1940141961695a830f0ea",
+   "size": 61405,
+   "modified": "2026-11-22T19:17:35.774Z"
+  },
+  {
+   "drive_ids": [
+    "1ZOo_fPLJ7bGegfBrYdqK29L5hLDh59XG"
+   ],
+   "drive_name": "2026-11-23_blog84_infographic.png",
+   "repo_path": "covers/2026-11-23/2026-11-23_blog84_infographic.png",
+   "md5": "4d5b3e45d2e76aa3e153625fda0a6af3",
+   "size": 91376,
+   "modified": "2026-11-22T19:17:38.358Z"
+  },
+  {
+   "drive_ids": [
+    "1Q7rHtIHxQPbExGBWlXTN3wPK9UT9Ym9s"
+   ],
+   "drive_name": "2026-11-23_blog85_banner.png",
+   "repo_path": "covers/2026-11-23/2026-11-23_blog85_banner.png",
+   "md5": "e29c721518473f56eb7a2863f8092506",
+   "size": 19760,
+   "modified": "2026-11-22T19:17:40.661Z"
+  },
+  {
+   "drive_ids": [
+    "12tOux9aC-srbrICr9xZnwQiGRcX7XJzu"
+   ],
+   "drive_name": "2026-11-23_blog85_checklist.png",
+   "repo_path": "covers/2026-11-23/2026-11-23_blog85_checklist.png",
+   "md5": "27112170d5494225985aa31f91b277ea",
+   "size": 62674,
+   "modified": "2026-11-22T19:17:43.173Z"
+  },
+  {
+   "drive_ids": [
+    "12AH4BoIRdTMqkkQaes3tRdsFrdxKr_be"
+   ],
+   "drive_name": "2026-11-23_blog85_infographic.png",
+   "repo_path": "covers/2026-11-23/2026-11-23_blog85_infographic.png",
+   "md5": "e87dc47281d02a0ada5a9677ab9e9a8e",
+   "size": 84589,
+   "modified": "2026-11-22T19:17:45.663Z"
+  },
+  {
+   "drive_ids": [
+    "1fe1mWWu98nv6-cY0oZbuRRELt9gIyPMK"
+   ],
+   "drive_name": "2026-11-23_blog86_banner.png",
+   "repo_path": "covers/2026-11-23/2026-11-23_blog86_banner_v1.png",
+   "md5": "a078ec138324e2df987603600651e144",
+   "size": 26323,
+   "modified": "2026-11-22T19:17:48.113Z",
+   "note": "Drive에 같은 이름·다른 내용 파일이 있어 수정시각 순으로 2026-11-23_blog86_banner_v1.png 로 저장"
+  },
+  {
+   "drive_ids": [
+    "1HAG-iEVrvKXf7qf8VmHbsBQJA6y4evZT"
+   ],
+   "drive_name": "2026-11-23_blog86_banner.png",
+   "repo_path": "covers/2026-11-23/2026-11-23_blog86_banner_v2.png",
+   "md5": "75c180d5b7d9d158409065d82fe80917",
+   "size": 30902,
+   "modified": "2026-11-22T19:24:26.793Z",
+   "note": "Drive에 같은 이름·다른 내용 파일이 있어 수정시각 순으로 2026-11-23_blog86_banner_v2.png 로 저장"
+  },
+  {
+   "drive_ids": [
+    "1foqWQC6uJrPsKqswe63Uubljtt_thrVK"
+   ],
+   "drive_name": "2026-11-23_blog86_checklist.png",
+   "repo_path": "covers/2026-11-23/2026-11-23_blog86_checklist_v1.png",
+   "md5": "d7e0f7696d4691a50feb5547c220120d",
+   "size": 55794,
+   "modified": "2026-11-22T19:17:50.412Z",
+   "note": "Drive에 같은 이름·다른 내용 파일이 있어 수정시각 순으로 2026-11-23_blog86_checklist_v1.png 로 저장"
+  },
+  {
+   "drive_ids": [
+    "1Bf5IsbIbXq6h4y3eHGmQQUHVGj-LuUUe"
+   ],
+   "drive_name": "2026-11-23_blog86_checklist.png",
+   "repo_path": "covers/2026-11-23/2026-11-23_blog86_checklist_v2.png",
+   "md5": "d975ed1a0a60a5900556764881e53161",
+   "size": 58016,
+   "modified": "2026-11-22T19:24:29.171Z",
+   "note": "Drive에 같은 이름·다른 내용 파일이 있어 수정시각 순으로 2026-11-23_blog86_checklist_v2.png 로 저장"
+  },
+  {
+   "drive_ids": [
+    "11Kxj_uWhpl-Z40SmWtcJnSHhLcykmS90"
+   ],
+   "drive_name": "2026-11-23_blog86_infographic.png",
+   "repo_path": "covers/2026-11-23/2026-11-23_blog86_infographic_v1.png",
+   "md5": "2970d2e4af786ff640072da888c5ff17",
+   "size": 79213,
+   "modified": "2026-11-22T19:17:52.672Z",
+   "note": "Drive에 같은 이름·다른 내용 파일이 있어 수정시각 순으로 2026-11-23_blog86_infographic_v1.png 로 저장"
+  },
+  {
+   "drive_ids": [
+    "1PqRKOPfBk9na-JRnog7AIt_gFi9KL5mQ"
+   ],
+   "drive_name": "2026-11-23_blog86_infographic.png",
+   "repo_path": "covers/2026-11-23/2026-11-23_blog86_infographic_v2.png",
+   "md5": "8bf50ff06d02ea6ceae4521edfb074d5",
+   "size": 89697,
+   "modified": "2026-11-22T19:24:31.613Z",
+   "note": "Drive에 같은 이름·다른 내용 파일이 있어 수정시각 순으로 2026-11-23_blog86_infographic_v2.png 로 저장"
+  },
+  {
+   "drive_ids": [
+    "1qOfylHaF6lNEqPlLQROY_7Ovy5LMGdp9"
+   ],
+   "drive_name": "2026-11-24_blog87_banner.png",
+   "repo_path": "covers/2026-11-24/2026-11-24_blog87_banner.png",
+   "md5": "0946482cb6495fab6e8cbf4f457fad3c",
+   "size": 27863,
+   "modified": "2026-11-23T19:15:51.258Z"
+  },
+  {
+   "drive_ids": [
+    "1P1_czA10dzYh_nzUmjm9A4jQpoka4tlY"
+   ],
+   "drive_name": "2026-11-24_blog87_checklist.png",
+   "repo_path": "covers/2026-11-24/2026-11-24_blog87_checklist.png",
+   "md5": "e17a53d9e8a6dd900b69439acec5b528",
+   "size": 60236,
+   "modified": "2026-11-23T19:15:53.582Z"
+  },
+  {
+   "drive_ids": [
+    "1uh1N64ifs18wIaJVuVrTcgCF-Dy8KsIx"
+   ],
+   "drive_name": "2026-11-24_blog87_infographic.png",
+   "repo_path": "covers/2026-11-24/2026-11-24_blog87_infographic.png",
+   "md5": "bd6a99b41a6e5f0245a12cdd98331a13",
+   "size": 105582,
+   "modified": "2026-11-23T19:15:55.832Z"
+  },
+  {
+   "drive_ids": [
+    "1-EpIyctJt6wfWOtkO_cCpWeEcr58HgD2"
+   ],
+   "drive_name": "2026-11-24_blog88_banner.png",
+   "repo_path": "covers/2026-11-24/2026-11-24_blog88_banner.png",
+   "md5": "11283734b33acf43f91d17bce4edaeba",
+   "size": 18453,
+   "modified": "2026-11-23T19:15:58.186Z"
+  },
+  {
+   "drive_ids": [
+    "1u_pQwDLxOOKC01Ey-2T_R1B2QLXMV09R"
+   ],
+   "drive_name": "2026-11-24_blog88_checklist.png",
+   "repo_path": "covers/2026-11-24/2026-11-24_blog88_checklist.png",
+   "md5": "4397b9fe7bae61e0766896c50f010c01",
+   "size": 51405,
+   "modified": "2026-11-23T19:16:00.587Z"
+  },
+  {
+   "drive_ids": [
+    "1iTdKlAU8NMuipt7bKhN56UkcMZPwwn-L"
+   ],
+   "drive_name": "2026-11-24_blog88_infographic.png",
+   "repo_path": "covers/2026-11-24/2026-11-24_blog88_infographic.png",
+   "md5": "33d2aa5090ea0fde8524e301a4ed086f",
+   "size": 75789,
+   "modified": "2026-11-23T19:16:03.133Z"
+  },
+  {
+   "drive_ids": [
+    "1ak9fUrsQKLnN4seovlP5LMBt2FfZl97S"
+   ],
+   "drive_name": "2026-11-24_blog89_banner.png",
+   "repo_path": "covers/2026-11-24/2026-11-24_blog89_banner.png",
+   "md5": "d9e492edb094e0488495cf2e63214584",
+   "size": 22480,
+   "modified": "2026-11-23T19:16:05.528Z"
+  },
+  {
+   "drive_ids": [
+    "1krjTqqSof8Q0R9mCf7zhDdD8-4E-YUus"
+   ],
+   "drive_name": "2026-11-24_blog89_checklist.png",
+   "repo_path": "covers/2026-11-24/2026-11-24_blog89_checklist.png",
+   "md5": "01a89b79a096015fe3493380e4f66a7e",
+   "size": 56785,
+   "modified": "2026-11-23T19:16:07.911Z"
+  },
+  {
+   "drive_ids": [
+    "1tlgJ-DcnQ1UkjoqqHNQrgT3K8CDzklVy"
+   ],
+   "drive_name": "2026-11-24_blog89_infographic.png",
+   "repo_path": "covers/2026-11-24/2026-11-24_blog89_infographic.png",
+   "md5": "4dde310af50d982f9da96bfbdb18c056",
+   "size": 84991,
+   "modified": "2026-11-23T19:16:10.381Z"
+  },
+  {
+   "drive_ids": [
+    "12TfyKWcSv2n5sbnpfJlRt6V8LWTYep8D"
+   ],
+   "drive_name": "2026-11-25_blog90_banner.png",
+   "repo_path": "covers/2026-11-25/2026-11-25_blog90_banner.png",
+   "md5": "11bde09233fb65ffa8f0c8b4876769b9",
+   "size": 29942,
+   "modified": "2026-11-24T19:17:07.107Z"
+  },
+  {
+   "drive_ids": [
+    "1-_7MpIftMiC3ZksDwf_Nw3dQbiEdhCJq"
+   ],
+   "drive_name": "2026-11-25_blog90_checklist.png",
+   "repo_path": "covers/2026-11-25/2026-11-25_blog90_checklist.png",
+   "md5": "a43bea710e6f2799cf9ef2bd77d8bec4",
+   "size": 46114,
+   "modified": "2026-11-24T19:17:09.479Z"
+  },
+  {
+   "drive_ids": [
+    "1f5mm7zA87qMDsyLxWNs0ialPpC4E4fe5"
+   ],
+   "drive_name": "2026-11-25_blog90_infographic.png",
+   "repo_path": "covers/2026-11-25/2026-11-25_blog90_infographic.png",
+   "md5": "b68609a2d3240cbd782722d0d5aa461f",
+   "size": 59834,
+   "modified": "2026-11-24T19:17:11.998Z"
+  },
+  {
+   "drive_ids": [
+    "1Duz7TbqIuPQJBxduDXUHJa89vLznmC4g"
+   ],
+   "drive_name": "2026-11-25_blog91_banner.png",
+   "repo_path": "covers/2026-11-25/2026-11-25_blog91_banner.png",
+   "md5": "e85044218b4f2c9f0906422ddba5a10a",
+   "size": 31766,
+   "modified": "2026-11-24T19:17:14.524Z"
+  },
+  {
+   "drive_ids": [
+    "1TzZ688zUSlt6mwlp3kc3sjMM1mm-w4PV"
+   ],
+   "drive_name": "2026-11-25_blog91_checklist.png",
+   "repo_path": "covers/2026-11-25/2026-11-25_blog91_checklist.png",
+   "md5": "ea43e26be3ef87d483125975fc3eeebe",
+   "size": 43952,
+   "modified": "2026-11-24T19:17:16.890Z"
+  },
+  {
+   "drive_ids": [
+    "1PwBGfR-1X4R3j-g9GZFWAzBLb5I-OPEB"
+   ],
+   "drive_name": "2026-11-25_blog91_infographic.png",
+   "repo_path": "covers/2026-11-25/2026-11-25_blog91_infographic.png",
+   "md5": "ac25cdb5b83e16e0d8d0f324aa5e0b40",
+   "size": 67266,
+   "modified": "2026-11-24T19:17:19.558Z"
+  },
+  {
+   "drive_ids": [
+    "1XiZGgEroRKKPVb4Ie25W-KcEXhhlXx7W"
+   ],
+   "drive_name": "2026-11-25_blog92_banner.png",
+   "repo_path": "covers/2026-11-25/2026-11-25_blog92_banner.png",
+   "md5": "a6fc4c2dac7ef88cec9dab5bb1ba9e7b",
+   "size": 29864,
+   "modified": "2026-11-24T19:17:22.151Z"
+  },
+  {
+   "drive_ids": [
+    "1gxQLIXBtI8MI1qgaF1ukf7yqmOXTs5rO"
+   ],
+   "drive_name": "2026-11-25_blog92_checklist.png",
+   "repo_path": "covers/2026-11-25/2026-11-25_blog92_checklist.png",
+   "md5": "9f0c13f4b490ed239cb07658692ebc30",
+   "size": 49634,
+   "modified": "2026-11-24T19:17:25.243Z"
+  },
+  {
+   "drive_ids": [
+    "1KLCUo8o16q9XbZmF-9yU0pYbdbv4LnDY"
+   ],
+   "drive_name": "2026-11-25_blog92_infographic.png",
+   "repo_path": "covers/2026-11-25/2026-11-25_blog92_infographic.png",
+   "md5": "afe9108ca7ffef7adff2df1a844344ea",
+   "size": 69887,
+   "modified": "2026-11-24T19:17:27.782Z"
+  },
+  {
+   "drive_ids": [
+    "1lLmmPsZZ6J8DoKy3xaNPxLJzjxHmV_15"
+   ],
+   "drive_name": "2026-11-26_blog93-banner.jpg",
+   "repo_path": "covers/2026-11-26/2026-11-26_blog93-banner.jpg",
+   "md5": "a5befbf3943cd77ba60c46a5c727a107",
+   "size": 126445,
+   "modified": "2026-11-25T19:20:08.339Z"
+  },
+  {
+   "drive_ids": [
+    "11TI05IDt64-NOawT1y5udmi9VnAwpLqy"
+   ],
+   "drive_name": "2026-11-26_blog93-infographic.jpg",
+   "repo_path": "covers/2026-11-26/2026-11-26_blog93-infographic.jpg",
+   "md5": "3d75724a63aeda881e8bad0e613507a3",
+   "size": 224038,
+   "modified": "2026-11-25T19:20:10.830Z"
+  },
+  {
+   "drive_ids": [
+    "124Qek7Swbb-sJ556T4ZyfIJJ0v-wonii"
+   ],
+   "drive_name": "2026-11-26_blog94-banner.jpg",
+   "repo_path": "covers/2026-11-26/2026-11-26_blog94-banner.jpg",
+   "md5": "58f8af624f43ca77f2f1048c36cdb53b",
+   "size": 128677,
+   "modified": "2026-11-25T19:20:13.415Z"
+  },
+  {
+   "drive_ids": [
+    "1a5Dm66tQ90KUkWeuRDqcXGlltjWESgow"
+   ],
+   "drive_name": "2026-11-26_blog94-infographic.jpg",
+   "repo_path": "covers/2026-11-26/2026-11-26_blog94-infographic.jpg",
+   "md5": "0d32ca3379c83b21b4164a3523d08fdb",
+   "size": 280628,
+   "modified": "2026-11-25T19:20:15.797Z"
+  },
+  {
+   "drive_ids": [
+    "1iMPZv3-SFUNMOiVi_tACt_31S5JgZIDj"
+   ],
+   "drive_name": "2026-11-26_blog95-banner.jpg",
+   "repo_path": "covers/2026-11-26/2026-11-26_blog95-banner.jpg",
+   "md5": "2e41b8a242593c1d878f954946ef5748",
+   "size": 127488,
+   "modified": "2026-11-25T19:20:18.144Z"
+  },
+  {
+   "drive_ids": [
+    "1LII-tAP1Tj6SBolEZ5R_YM1ovXJMLli6"
+   ],
+   "drive_name": "2026-11-26_blog95-infographic.jpg",
+   "repo_path": "covers/2026-11-26/2026-11-26_blog95-infographic.jpg",
+   "md5": "0ba8f3696b3e318d2ea9d478012c5ead",
+   "size": 252038,
+   "modified": "2026-11-25T19:20:20.430Z"
+  },
+  {
+   "drive_ids": [
+    "1blc4aw-vpP8Xa6XAVTL6IXlHgJkEa0qY"
+   ],
+   "drive_name": "2026-11-27_blog07-banner.jpg",
+   "repo_path": "covers/2026-11-27/2026-11-27_blog07-banner.jpg",
+   "md5": "0577ccc7b2967cb93955acd174f275d3",
+   "size": 119892,
+   "modified": "2026-11-27T09:52:12.591Z"
+  },
+  {
+   "drive_ids": [
+    "1I-RzVa6DCuFRkOGTVPq-OowMjH39Ng2H"
+   ],
+   "drive_name": "2026-11-27_blog07-infographic.jpg",
+   "repo_path": "covers/2026-11-27/2026-11-27_blog07-infographic.jpg",
+   "md5": "834e5fd07ef238c48814342876587d3f",
+   "size": 215455,
+   "modified": "2026-11-27T09:52:14.065Z"
+  },
+  {
+   "drive_ids": [
+    "1itIjSgypJRaDO3L8on4RGnqxaM48z9SP"
+   ],
+   "drive_name": "2026-11-27_blog12-banner.jpg",
+   "repo_path": "covers/2026-11-27/2026-11-27_blog12-banner.jpg",
+   "md5": "54f8590dec8274cd52a0693569eff12e",
+   "size": 99505,
+   "modified": "2026-11-27T09:52:15.575Z"
+  },
+  {
+   "drive_ids": [
+    "1305rX64Qncpmhh8_7VaqoN7TsqSWqO0_"
+   ],
+   "drive_name": "2026-11-27_blog12-infographic.jpg",
+   "repo_path": "covers/2026-11-27/2026-11-27_blog12-infographic.jpg",
+   "md5": "e8b6b8034869fd9da4ae7ef675a78f9a",
+   "size": 217192,
+   "modified": "2026-11-27T09:52:17.175Z"
+  },
+  {
+   "drive_ids": [
+    "186IpSOox8qzLICZ8I0Dbwaepk2Otf3CE"
+   ],
+   "drive_name": "2026-11-27_blog18-banner.jpg",
+   "repo_path": "covers/2026-11-27/2026-11-27_blog18-banner.jpg",
+   "md5": "43e9ebd5b235aecdcff514f66b386188",
+   "size": 105952,
+   "modified": "2026-11-27T09:52:18.581Z"
+  },
+  {
+   "drive_ids": [
+    "1tYRaOzfLEQfeR3H78FcRFGI59sI2QvM7"
+   ],
+   "drive_name": "2026-11-27_blog18-infographic.jpg",
+   "repo_path": "covers/2026-11-27/2026-11-27_blog18-infographic.jpg",
+   "md5": "76e531ee33e2a6aa106ad3249bd7ca30",
+   "size": 207684,
+   "modified": "2026-11-27T09:52:20.047Z"
+  },
+  {
+   "drive_ids": [
+    "1_a6yVH9MzIKI62_F_z1T9ErfDbUqqBQb"
+   ],
+   "drive_name": "2026-12-01_blog96-banner.jpg",
+   "repo_path": "covers/2026-12-01/2026-12-01_blog96-banner.jpg",
+   "md5": "aca22e6f7095c2f19e44f80be1fa2052",
+   "size": 5857,
+   "modified": "2026-11-30T19:21:23.770Z"
+  },
+  {
+   "drive_ids": [
+    "19-A0v2MG4NYpFJLQiIeS_Gsi2eeuN7Ms"
+   ],
+   "drive_name": "2026-12-01_blog96-infographic.jpg",
+   "repo_path": "covers/2026-12-01/2026-12-01_blog96-infographic.jpg",
+   "md5": "e1965d5eda0aacfc17aac5d738f1bb9c",
+   "size": 82251,
+   "modified": "2026-11-30T19:21:26.463Z"
+  },
+  {
+   "drive_ids": [
+    "1Nt-e0I4GaTCPvkn8WpMC4wtFKOFrLuIs"
+   ],
+   "drive_name": "2026-12-01_blog97-banner.jpg",
+   "repo_path": "covers/2026-12-01/2026-12-01_blog97-banner.jpg",
+   "md5": "aca22e6f7095c2f19e44f80be1fa2052",
+   "size": 5857,
+   "modified": "2026-11-30T19:21:28.935Z"
+  },
+  {
+   "drive_ids": [
+    "18zMNHPMd1QwcLuLPtNKryAQrC3DiCQFe"
+   ],
+   "drive_name": "2026-12-01_blog97-infographic.jpg",
+   "repo_path": "covers/2026-12-01/2026-12-01_blog97-infographic.jpg",
+   "md5": "50977bb9db6ccb34a2816058a95d4c77",
+   "size": 91604,
+   "modified": "2026-11-30T19:21:31.311Z"
+  },
+  {
+   "drive_ids": [
+    "1d2I80gvd3DDRAzxImAEJC6UhB-tFVARb"
+   ],
+   "drive_name": "2026-12-01_blog98-banner.jpg",
+   "repo_path": "covers/2026-12-01/2026-12-01_blog98-banner.jpg",
+   "md5": "aca22e6f7095c2f19e44f80be1fa2052",
+   "size": 5857,
+   "modified": "2026-11-30T19:21:33.595Z"
+  },
+  {
+   "drive_ids": [
+    "1oE4Wivufra8eGPyR7jvABOsWyW9cPF2Q"
+   ],
+   "drive_name": "2026-12-01_blog98-infographic.jpg",
+   "repo_path": "covers/2026-12-01/2026-12-01_blog98-infographic.jpg",
+   "md5": "d0bb75f538adad02e65362e967fdc12f",
+   "size": 78672,
+   "modified": "2026-11-30T19:21:36.253Z"
+  },
+  {
+   "drive_ids": [
+    "1fQj99nqvJar9Q72S1_cAhzQwLjU955V-"
+   ],
+   "drive_name": "baemin1900_banner.png",
+   "repo_path": "covers/baemin1900_banner.png",
+   "md5": "b34a8af69da5c7481beabf62e47ae0ed",
+   "size": 51068,
+   "modified": "2026-11-18T05:42:37.744Z"
+  },
+  {
+   "drive_ids": [
+    "1i8Brl0qyBson5OEf0UbzeNcqPHgZ3poE"
+   ],
+   "drive_name": "baemin1900_infographic.png",
+   "repo_path": "covers/baemin1900_infographic.png",
+   "md5": "3b11be9960be1c4470fc4e36d4bf75e6",
+   "size": 101606,
+   "modified": "2026-11-18T05:42:40.428Z"
+  },
+  {
+   "drive_ids": [
+    "1OJCYIQ4rq0H9_n4Z9BuiH-HaGvyx9rT4",
+    "1hBhre3hmgl484MxizbqlXuuYJgQVqUOe"
+   ],
+   "drive_name": "blog51_banner.png",
+   "repo_path": "covers/blog51_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:42:43.079Z"
+  },
+  {
+   "drive_ids": [
+    "1YU_PZ-yUuRxjvTjXNGwa54lAfC2AJDwx"
+   ],
+   "drive_name": "blog51_infographic.png",
+   "repo_path": "covers/blog51_infographic.png",
+   "md5": "9156fa5e03f3de05e1617b2a6b56aca1",
+   "size": 87652,
+   "modified": "2026-11-18T05:42:45.435Z"
+  },
+  {
+   "drive_ids": [
+    "1wjkYlv_Xtjf9B7crv0XCvxaeXgtJeILP"
+   ],
+   "drive_name": "blog52_banner.png",
+   "repo_path": "covers/blog52_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:42:48.314Z"
+  },
+  {
+   "drive_ids": [
+    "1VGq3ytipug6cEbEAZBsNlDmV0_oOzaME"
+   ],
+   "drive_name": "blog52_infographic.png",
+   "repo_path": "covers/blog52_infographic.png",
+   "md5": "bad30c974bde6ec82fd4031b14106082",
+   "size": 100489,
+   "modified": "2026-11-18T05:42:51.109Z"
+  },
+  {
+   "drive_ids": [
+    "1hqKUOt_r-gWtnWvAnI606gQ_1yooLQgh"
+   ],
+   "drive_name": "blog53_banner.png",
+   "repo_path": "covers/blog53_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:42:54.023Z"
+  },
+  {
+   "drive_ids": [
+    "1D_pruL7xZ2F9YVn3E5-ci-yn7tv3Yvnd"
+   ],
+   "drive_name": "blog53_infographic.png",
+   "repo_path": "covers/blog53_infographic.png",
+   "md5": "9085b62e5a33b5c0198577eb5093870b",
+   "size": 92582,
+   "modified": "2026-11-18T05:42:56.797Z"
+  },
+  {
+   "drive_ids": [
+    "1Qs1lY3goi2ijMosYW5MPrUQ0HcD5RCJz"
+   ],
+   "drive_name": "blog54_banner.png",
+   "repo_path": "covers/blog54_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:42:59.286Z"
+  },
+  {
+   "drive_ids": [
+    "1W6MX2ayucOBZe3yS5VI4WKzDlhrZfVUP"
+   ],
+   "drive_name": "blog54_infographic.png",
+   "repo_path": "covers/blog54_infographic.png",
+   "md5": "2185255d4b9b01534755fc45929e53f7",
+   "size": 93127,
+   "modified": "2026-11-18T05:43:02.034Z"
+  },
+  {
+   "drive_ids": [
+    "167YpfQsNN2gS_Rl0Y0fZ7kHqN-OXyLhe"
+   ],
+   "drive_name": "blog55_banner.png",
+   "repo_path": "covers/blog55_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:43:04.728Z"
+  },
+  {
+   "drive_ids": [
+    "1sFGcuf8u-yKZTaGvxx4AU14dX9SmHxJn"
+   ],
+   "drive_name": "blog55_infographic.png",
+   "repo_path": "covers/blog55_infographic.png",
+   "md5": "620c1c6fb070735676417057b664d931",
+   "size": 84991,
+   "modified": "2026-11-18T05:43:07.204Z"
+  },
+  {
+   "drive_ids": [
+    "1Gx8NDBWIjbg_Lss0IUKvMZ2a5OwkGlql"
+   ],
+   "drive_name": "blog56_banner.png",
+   "repo_path": "covers/blog56_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:43:09.819Z"
+  },
+  {
+   "drive_ids": [
+    "1kBRKrTDjJw3pPTn-zuMqwZmK2hYC1GHA"
+   ],
+   "drive_name": "blog56_infographic.png",
+   "repo_path": "covers/blog56_infographic.png",
+   "md5": "942debde95f8cf1dc106ab300a829764",
+   "size": 102328,
+   "modified": "2026-11-18T05:43:13.098Z"
+  },
+  {
+   "drive_ids": [
+    "13OGgIP3xMtzqwlS_lVQnDXSsejAWK6N5"
+   ],
+   "drive_name": "blog59_banner.png",
+   "repo_path": "covers/blog59_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:43:15.629Z"
+  },
+  {
+   "drive_ids": [
+    "1Ify-u_az3SkmrBlmK8nOLUJjzu7bMkf6"
+   ],
+   "drive_name": "blog59_infographic.png",
+   "repo_path": "covers/blog59_infographic.png",
+   "md5": "33b1b2410f035778f324b5d9edf4ca77",
+   "size": 83554,
+   "modified": "2026-11-18T05:43:18.197Z"
+  },
+  {
+   "drive_ids": [
+    "1I1H0EehLTfQqDMaJlZTcw9fb7Dz-doFz"
+   ],
+   "drive_name": "blog60_banner.png",
+   "repo_path": "covers/blog60_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:43:20.846Z"
+  },
+  {
+   "drive_ids": [
+    "1ksOKhQmb4Z03enq2OKb44slu5lefiCku"
+   ],
+   "drive_name": "blog60_infographic.png",
+   "repo_path": "covers/blog60_infographic.png",
+   "md5": "687331c32e569c71f06355b832a7e0f3",
+   "size": 82851,
+   "modified": "2026-11-18T05:43:24.294Z"
+  },
+  {
+   "drive_ids": [
+    "1nbKYwEqOqnYObfpDCtB3eH9vKPuqGDaQ"
+   ],
+   "drive_name": "blog61_banner.png",
+   "repo_path": "covers/blog61_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:43:26.785Z"
+  },
+  {
+   "drive_ids": [
+    "1C6VI4_SsFrAcOjAQL87HsWeJ-qBGnpEr"
+   ],
+   "drive_name": "blog61_infographic.png",
+   "repo_path": "covers/blog61_infographic.png",
+   "md5": "cd739f9db8107aa485d977824e6c4d85",
+   "size": 81792,
+   "modified": "2026-11-18T05:43:29.388Z"
+  },
+  {
+   "drive_ids": [
+    "1lshaeu6NqDtoMrRfXmWXWPUBMcAaVHHc"
+   ],
+   "drive_name": "blog62_banner.png",
+   "repo_path": "covers/blog62_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:43:32.099Z"
+  },
+  {
+   "drive_ids": [
+    "1d6iLq0ZDK7XYW4AeU3XRCOE5gpOUDOP-"
+   ],
+   "drive_name": "blog62_infographic.png",
+   "repo_path": "covers/blog62_infographic.png",
+   "md5": "e9563cf5997ebc04c0b27ad54abd8964",
+   "size": 88113,
+   "modified": "2026-11-18T05:43:34.586Z"
+  },
+  {
+   "drive_ids": [
+    "1nkTjmHPnKj-rC5RKBLUbEs79bj-JXNB2"
+   ],
+   "drive_name": "blog63_banner.png",
+   "repo_path": "covers/blog63_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:43:37.244Z"
+  },
+  {
+   "drive_ids": [
+    "1VBr1kk8x1L8lG1Q8EBaqHaqWk3bXiHZA"
+   ],
+   "drive_name": "blog63_infographic.png",
+   "repo_path": "covers/blog63_infographic.png",
+   "md5": "1ef92c898e7c27b39e6fe78498a9cc5b",
+   "size": 77371,
+   "modified": "2026-11-18T05:43:39.694Z"
+  },
+  {
+   "drive_ids": [
+    "12S4BbC2a4iRLti2aTQsl70acq7T5cC2C"
+   ],
+   "drive_name": "blog64_banner.png",
+   "repo_path": "covers/blog64_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:43:42.141Z"
+  },
+  {
+   "drive_ids": [
+    "1Xa8BUrfvTyZF-qKLI7Rc2Gq7kTFeKEnC"
+   ],
+   "drive_name": "blog64_infographic.png",
+   "repo_path": "covers/blog64_infographic.png",
+   "md5": "4a906177ab14c3b50f31b3d0848f14e2",
+   "size": 86219,
+   "modified": "2026-11-18T05:43:44.762Z"
+  },
+  {
+   "drive_ids": [
+    "10wZQB3flR4-yZHrrkyJHpFQBt1OfsiRV"
+   ],
+   "drive_name": "blog65_banner.png",
+   "repo_path": "covers/blog65_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:43:47.380Z"
+  },
+  {
+   "drive_ids": [
+    "1lj1viUEF3lug2PVwvNk58Kvo8ZT8iJyS"
+   ],
+   "drive_name": "blog65_infographic.png",
+   "repo_path": "covers/blog65_infographic.png",
+   "md5": "abebb6ee1c098cce03c633d555a86412",
+   "size": 79907,
+   "modified": "2026-11-18T05:43:49.932Z"
+  },
+  {
+   "drive_ids": [
+    "1CiIBbexk64OTAgv4w6AtAKAhMJDQULHv"
+   ],
+   "drive_name": "blog66_banner.png",
+   "repo_path": "covers/blog66_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:43:52.531Z"
+  },
+  {
+   "drive_ids": [
+    "1zfLVz727FXlQNvGNxO-bHWyvoRQ6jC_O"
+   ],
+   "drive_name": "blog66_infographic.png",
+   "repo_path": "covers/blog66_infographic.png",
+   "md5": "3d3db752d94cf6f356f5eb9ab3155313",
+   "size": 92378,
+   "modified": "2026-11-18T05:43:55.143Z"
+  },
+  {
+   "drive_ids": [
+    "1vA_wDV_EFJemw6rRq9YlHe9VqMEkOOiq"
+   ],
+   "drive_name": "blog67_banner.png",
+   "repo_path": "covers/blog67_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:43:57.917Z"
+  },
+  {
+   "drive_ids": [
+    "1r5A4_SAuZqTNu6mQ4xF9gVqrZf13DyQ2"
+   ],
+   "drive_name": "blog67_infographic.png",
+   "repo_path": "covers/blog67_infographic.png",
+   "md5": "b67ab074a2dfd9482820e8c94b023aa6",
+   "size": 80814,
+   "modified": "2026-11-18T05:44:00.711Z"
+  },
+  {
+   "drive_ids": [
+    "15fWbqot2Twyx9DhEM9sesTjMeiXJEOrS"
+   ],
+   "drive_name": "blog68sbux_banner.png",
+   "repo_path": "covers/blog68sbux_banner.png",
+   "md5": "218fdf42bc6df9db3bdf16c12fa5acd1",
+   "size": 52646,
+   "modified": "2026-11-18T05:44:03.703Z"
+  },
+  {
+   "drive_ids": [
+    "1MAI9Yd3iv_JTSAYoAmEKI_bCwMc69m37"
+   ],
+   "drive_name": "blog68sbux_infographic.png",
+   "repo_path": "covers/blog68sbux_infographic.png",
+   "md5": "8e4415125b115f24f0699cba7c0b90c8",
+   "size": 90350,
+   "modified": "2026-11-18T05:44:06.247Z"
+  },
+  {
+   "drive_ids": [
+    "18vgOgauKHmFAjisRmNJhCt5x37csEjWX"
+   ],
+   "drive_name": "spec_card.png",
+   "repo_path": "covers/spec_card.png",
+   "md5": "4f9640f3b88cdbc7eb492589ce4b0158",
+   "size": 109613,
+   "modified": "2026-11-18T05:44:08.960Z"
+  },
+  {
+   "drive_ids": [
+    "1e-EixzukdeTKR-UtHt03DOQnIVeNzGGa"
+   ],
+   "drive_name": "yale_card.png",
+   "repo_path": "covers/yale_card.png",
+   "md5": "22e3e24bbb375dba8b9aba4e0ada8e47",
+   "size": 154482,
+   "modified": "2026-11-18T05:44:11.626Z"
+  },
+  {
+   "drive_ids": [
+    "12KGsuuzkJwb-Br3iRd8VJOvuULjVbE3i"
+   ],
+   "drive_name": "yale_photo.jpg",
+   "repo_path": "covers/yale_photo.jpg",
+   "md5": "11f1bdd13c9666102ade3840d84c0c6b",
+   "size": 595380,
+   "modified": "2026-11-18T05:44:14.340Z"
+  }
+ ],
+ "repo_only": [
+  {
+   "repo_path": "covers/2026-11-28/2026-11-28_blog07-infographic.jpg",
+   "md5": "339c67a56d17092c6bdbc1ce71d0253e",
+   "size": 211057,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-11-28/2026-11-28_blog12-banner.jpg",
+   "md5": "30e343823a06f24db1166a632c52b5e7",
+   "size": 110583,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-11-28/2026-11-28_blog07-banner.jpg",
+   "md5": "47f6cb38443501a17b966386823e3db5",
+   "size": 107914,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-11-28/2026-11-28_blog12-infographic.jpg",
+   "md5": "dca4ae210bbb569220a31407155c32e3",
+   "size": 244954,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-11-28/2026-11-28_blog18-infographic.jpg",
+   "md5": "4a58a561ff67cacd928814274797614c",
+   "size": 207664,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-11-28/2026-11-28_blog18-banner.jpg",
+   "md5": "c9686a896953e55eb168fb3caa6b7059",
+   "size": 94298,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-02/buffett_principles_1200x900.png",
+   "md5": "83adfde50117a73489c7193651dd4220",
+   "size": 87910,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-02/buffett_timeline_1200x1460.png",
+   "md5": "8efbe78f678534a94f14e18090e9bcec",
+   "size": 151452,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-02/buffett_lead_1200x630.png",
+   "md5": "f5e757d37bfd3d6b725fca71b78b1e7d",
+   "size": 68692,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  }
+ ]
+}
