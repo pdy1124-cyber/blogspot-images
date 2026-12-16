@@ -8,14 +8,14 @@
  "repo": "pdy1124-cyber/blogspot-images",
  "path_rule": "드라이브 파일명이 YYYY-MM-DD로 시작하면 covers/YYYY-MM-DD/ 아래, 아니면 covers/ 바로 아래에 드라이브 원본 파일명 그대로 저장(확장자 변환 없음)",
  "collision_rule": "같은 이름·다른 내용이면 수정시각 오래된 것부터 _v1, _v2 ... 접미사",
- "generated_at": "2026-12-09T06:20:00+09:00",
+ "generated_at": "2026-12-17T06:35:00+09:00",
  "counts": {
-  "drive_files": 123,
-  "drive_unique_contents": 98,
-  "mirrored_entries": 122,
+  "drive_files": 125,
+  "drive_unique_contents": 100,
+  "mirrored_entries": 124,
   "already_present": 18,
   "added_this_run": 104,
-  "repo_only_files": 9
+  "repo_only_files": 20
  },
  "files": [
   {
@@ -900,6 +900,16 @@
   },
   {
    "drive_ids": [
+    "1eqmLxYXpN5Dasi3xvBFCTuo3jejnnteC"
+   ],
+   "drive_name": "banner_navy.png",
+   "repo_path": "covers/banner_navy.png",
+   "md5": "ca0acc374f237b7fb4de0d96d32d23e0",
+   "size": 6530,
+   "modified": "2026-12-16T02:46:18.024Z"
+  },
+  {
+   "drive_ids": [
     "1OJCYIQ4rq0H9_n4Z9BuiH-HaGvyx9rT4",
     "1hBhre3hmgl484MxizbqlXuuYJgQVqUOe"
    ],
@@ -1221,6 +1231,16 @@
   },
   {
    "drive_ids": [
+    "1J_GtLouBWdbXA7C4AReWMxt62vjOWAbB"
+   ],
+   "drive_name": "infographic_gohyang.png",
+   "repo_path": "covers/infographic_gohyang.png",
+   "md5": "8f2b7c16e1506ec561727ff5e1e0611d",
+   "size": 139125,
+   "modified": "2026-12-16T02:46:18.870Z"
+  },
+  {
+   "drive_ids": [
     "18vgOgauKHmFAjisRmNJhCt5x37csEjWX"
    ],
    "drive_name": "spec_card.png",
@@ -1252,6 +1272,12 @@
  ],
  "repo_only": [
   {
+   "repo_path": "covers/2026-11-28/2026-11-28_blog07-banner.jpg",
+   "md5": "47f6cb38443501a17b966386823e3db5",
+   "size": 107914,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
    "repo_path": "covers/2026-11-28/2026-11-28_blog07-infographic.jpg",
    "md5": "339c67a56d17092c6bdbc1ce71d0253e",
    "size": 211057,
@@ -1264,15 +1290,15 @@
    "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
   },
   {
-   "repo_path": "covers/2026-11-28/2026-11-28_blog07-banner.jpg",
-   "md5": "47f6cb38443501a17b966386823e3db5",
-   "size": 107914,
-   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
-  },
-  {
    "repo_path": "covers/2026-11-28/2026-11-28_blog12-infographic.jpg",
    "md5": "dca4ae210bbb569220a31407155c32e3",
    "size": 244954,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-11-28/2026-11-28_blog18-banner.jpg",
+   "md5": "c9686a896953e55eb168fb3caa6b7059",
+   "size": 94298,
    "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
   },
   {
@@ -1282,9 +1308,9 @@
    "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
   },
   {
-   "repo_path": "covers/2026-11-28/2026-11-28_blog18-banner.jpg",
-   "md5": "c9686a896953e55eb168fb3caa6b7059",
-   "size": 94298,
+   "repo_path": "covers/2026-12-02/buffett_lead_1200x630.png",
+   "md5": "f5e757d37bfd3d6b725fca71b78b1e7d",
+   "size": 68692,
    "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
   },
   {
@@ -1300,10 +1326,82 @@
    "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
   },
   {
-   "repo_path": "covers/2026-12-02/buffett_lead_1200x630.png",
-   "md5": "f5e757d37bfd3d6b725fca71b78b1e7d",
-   "size": 68692,
+   "repo_path": "covers/2026-12-16/2026-12-16_gemini-agent_blogspot_00_cover.jpg",
+   "md5": "cbc2b059b720e5f0ee0ce0e377093a0a",
+   "size": 70731,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-16/2026-12-16_gemini-agent_blogspot_01_free4.jpg",
+   "md5": "8180cd9778a4f5a43033dd0a431255a0",
+   "size": 58751,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-16/2026-12-16_gemini-agent_blogspot_02_limit15.jpg",
+   "md5": "38aa1aae354318bf6f3a0c2f2478664f",
+   "size": 82956,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-16/2026-12-16_gemini-agent_blogspot_03_agentui.jpg",
+   "md5": "d157258db26e791e7236787d930f8a1d",
+   "size": 103833,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-16/2026-12-16_gemini-agent_tistory_00_cover.jpg",
+   "md5": "c9585173a0e879c22f68bbc8c91254d2",
+   "size": 134454,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-16/2026-12-16_gemini-agent_tistory_00_cover_v2.jpg",
+   "md5": "708ea2ec980ed0ade471dfb91adf7142",
+   "size": 138114,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-16/2026-12-16_gemini-agent_tistory_01_workspace.jpg",
+   "md5": "a207ff24224cbca120267a007c3672e7",
+   "size": 82234,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-16/2026-12-16_gemini-agent_tistory_02_agenttab.jpg",
+   "md5": "706fe01e972bcec198611f443f9fc272",
+   "size": 111657,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-16/2026-12-16_gemini-agent_tistory_03_morning.jpg",
+   "md5": "8c3c218d80f1f9131b21c85d0bac72fa",
+   "size": 35180,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "posts/banner_navy.png",
+   "md5": "5f9caaf58e7e92cc7ebd212a9db3516f",
+   "size": 9174,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "posts/infographic_card.png",
+   "md5": "a538d02e45aba7e5bfefaa03735525be",
+   "size": 118161,
    "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
   }
- ]
+ ],
+ "last_sync": {
+  "at": "2026-12-17T06:35:00+09:00",
+  "drive_files": 125,
+  "drive_unique_contents": 100,
+  "added": 2,
+  "changed": 0,
+  "removed_from_drive": 0,
+  "added_paths": [
+   "covers/banner_navy.png",
+   "covers/infographic_gohyang.png"
+  ]
+ }
 }
