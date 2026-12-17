@@ -8,14 +8,14 @@
  "repo": "pdy1124-cyber/blogspot-images",
  "path_rule": "드라이브 파일명이 YYYY-MM-DD로 시작하면 covers/YYYY-MM-DD/ 아래, 아니면 covers/ 바로 아래에 드라이브 원본 파일명 그대로 저장(확장자 변환 없음)",
  "collision_rule": "같은 이름·다른 내용이면 수정시각 오래된 것부터 _v1, _v2 ... 접미사",
- "generated_at": "2026-12-17T06:35:00+09:00",
+ "generated_at": "2026-12-18T06:47:10+09:00",
  "counts": {
-  "drive_files": 125,
-  "drive_unique_contents": 100,
-  "mirrored_entries": 124,
-  "already_present": 18,
-  "added_this_run": 104,
-  "repo_only_files": 20
+  "drive_files": 137,
+  "drive_unique_contents": 112,
+  "mirrored_entries": 136,
+  "already_present": 6,
+  "added_this_run": 6,
+  "repo_only_files": 26
  },
  "files": [
   {
@@ -880,6 +880,126 @@
   },
   {
    "drive_ids": [
+    "1z3z9rO159S6HpxGKhj3KUmjOj2Fb19on"
+   ],
+   "drive_name": "2026-12-17_kakaopay_news_01_cover.jpg",
+   "repo_path": "covers/2026-12-17/2026-12-17_kakaopay_news_01_cover.jpg",
+   "md5": "e77e0ba06c388953be78d2e9fea4233a",
+   "size": 97775,
+   "modified": "2026-12-17T09:37:08.769Z"
+  },
+  {
+   "drive_ids": [
+    "1e5TdEs7GKzZ62yX_Ea3eGPZyu8Futbf7"
+   ],
+   "drive_name": "2026-12-17_kakaopay_news_02_samsung.jpg",
+   "repo_path": "covers/2026-12-17/2026-12-17_kakaopay_news_02_samsung.jpg",
+   "md5": "34fe2b877e25042f7b84b597b8cffeae",
+   "size": 120312,
+   "modified": "2026-12-17T09:37:09.793Z"
+  },
+  {
+   "drive_ids": [
+    "1j-NZc0_x1xUsV16jqz7ZyPapBgESafsJ"
+   ],
+   "drive_name": "2026-12-17_kakaopay_news_03_gold.jpg",
+   "repo_path": "covers/2026-12-17/2026-12-17_kakaopay_news_03_gold.jpg",
+   "md5": "3c63a19c8bd35eef2c80970343d1cf3d",
+   "size": 108566,
+   "modified": "2026-12-17T09:37:10.747Z"
+  },
+  {
+   "drive_ids": [
+    "15Jyp3dPDVUuYlE-8l3QFSx0_k21XiTXx"
+   ],
+   "drive_name": "2026-12-17_kakaopay_news_04_rates_home.jpg",
+   "repo_path": "covers/2026-12-17/2026-12-17_kakaopay_news_04_rates_home.jpg",
+   "md5": "7fabef2e05de9035771bd8b99a347d83",
+   "size": 131188,
+   "modified": "2026-12-17T09:37:11.534Z"
+  },
+  {
+   "drive_ids": [
+    "1InYkgWivwzE9B3PFMtxpVDT7Mhje0QK2"
+   ],
+   "drive_name": "2026-12-17_kakaopay_tistory_01_cover.jpg",
+   "repo_path": "covers/2026-12-17/2026-12-17_kakaopay_tistory_01_cover.jpg",
+   "md5": "65bc3e77971b5446731e75ce73c0e088",
+   "size": 72717,
+   "modified": "2026-12-17T09:47:22.474Z"
+  },
+  {
+   "drive_ids": [
+    "1goQayTfrAgwUhrAd1QfXvQ9riskZdn__"
+   ],
+   "drive_name": "2026-12-17_kakaopay_tistory_02_steps.jpg",
+   "repo_path": "covers/2026-12-17/2026-12-17_kakaopay_tistory_02_steps.jpg",
+   "md5": "00ad504f2a066a30e195cfa0c63703a0",
+   "size": 107450,
+   "modified": "2026-12-17T09:47:23.568Z"
+  },
+  {
+   "drive_ids": [
+    "1EnImuh-1RZcv76WI_P8-xJ6Eb7CTACJb"
+   ],
+   "drive_name": "2026-12-18_blog07-banner-tistory.png",
+   "repo_path": "covers/2026-12-18/2026-12-18_blog07-banner-tistory.png",
+   "md5": "a9dc59061003f9d24d304313176b4f53",
+   "size": 78147,
+   "modified": "2026-12-17T09:26:43.919Z"
+  },
+  {
+   "drive_ids": [
+    "1GN5NVGAXNAWG8SE6DWtXMo6pqd5FdSYS"
+   ],
+   "drive_name": "2026-12-18_blog07-banner.png",
+   "repo_path": "covers/2026-12-18/2026-12-18_blog07-banner.png",
+   "md5": "469a44e0067de6048b24129f77d579f7",
+   "size": 78465,
+   "modified": "2026-12-17T09:26:45.333Z"
+  },
+  {
+   "drive_ids": [
+    "1TZTNN9pX41vP8bex6zbTwfjHNMB5Zf-1"
+   ],
+   "drive_name": "2026-12-18_blog07-infographic-gold.png",
+   "repo_path": "covers/2026-12-18/2026-12-18_blog07-infographic-gold.png",
+   "md5": "42192fa3b5fd9dd21f7e6939dccde2b9",
+   "size": 99711,
+   "modified": "2026-12-17T09:26:47.190Z"
+  },
+  {
+   "drive_ids": [
+    "1MkW0CjjRpKtXY-JHrQBwAuGpJ5wHNVA7"
+   ],
+   "drive_name": "2026-12-18_blog07-infographic-mycheck.png",
+   "repo_path": "covers/2026-12-18/2026-12-18_blog07-infographic-mycheck.png",
+   "md5": "c441f2053ff909962ee5ef79d0d01659",
+   "size": 96727,
+   "modified": "2026-12-17T09:26:48.697Z"
+  },
+  {
+   "drive_ids": [
+    "1yi1kHTLsUdEFHu9KbM8cqd1AVV4f21F_"
+   ],
+   "drive_name": "2026-12-18_blog07-infographic-rates.png",
+   "repo_path": "covers/2026-12-18/2026-12-18_blog07-infographic-rates.png",
+   "md5": "56b240bb9ffed145034b527ea2b9abf1",
+   "size": 81593,
+   "modified": "2026-12-17T09:26:50.103Z"
+  },
+  {
+   "drive_ids": [
+    "14N2GCrT3d7EQ_oLok2LHR8xVC5L7UFSc"
+   ],
+   "drive_name": "2026-12-18_blog07-infographic-rw.png",
+   "repo_path": "covers/2026-12-18/2026-12-18_blog07-infographic-rw.png",
+   "md5": "560a892fe71f5578db8f17565cff3b80",
+   "size": 128099,
+   "modified": "2026-12-17T09:26:51.416Z"
+  },
+  {
+   "drive_ids": [
     "1fQj99nqvJar9Q72S1_cAhzQwLjU955V-"
    ],
    "drive_name": "baemin1900_banner.png",
@@ -1380,6 +1500,42 @@
    "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
   },
   {
+   "repo_path": "covers/2026-12-17/2026-12-17_course-index_blogspot_00_cover.jpg",
+   "md5": "99a07c39ec6b4fa70878cef8706acaf9",
+   "size": 100271,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-17/2026-12-17_course-index_blogspot_01_roadmap.jpg",
+   "md5": "f8196b525633858e7721584680c9e2bc",
+   "size": 133059,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-17/2026-12-17_course-index_blogspot_02_script.jpg",
+   "md5": "3b1e9f4a59f5f1bcaaa0ed8b03b6f043",
+   "size": 119918,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-17/2026-12-17_course-index_tistory_00_cover.jpg",
+   "md5": "62c17fa7ca0f66a81b16bd2d82c40b48",
+   "size": 87336,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-17/2026-12-17_course-index_tistory_01_checklist.jpg",
+   "md5": "b3b1538aa27dec904807cb87b3791b8e",
+   "size": 114952,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
+   "repo_path": "covers/2026-12-17/2026-12-17_course-index_tistory_02_compare.jpg",
+   "md5": "780b4705fe3ff0f4fc157b605959dc42",
+   "size": 108634,
+   "note": "Drive blogspot-images 폴더에 대응 파일 없음(로컬 생성분)"
+  },
+  {
    "repo_path": "posts/banner_navy.png",
    "md5": "5f9caaf58e7e92cc7ebd212a9db3516f",
    "size": 9174,
@@ -1393,15 +1549,27 @@
   }
  ],
  "last_sync": {
-  "at": "2026-12-17T06:35:00+09:00",
-  "drive_files": 125,
-  "drive_unique_contents": 100,
-  "added": 2,
+  "at": "2026-12-18T06:47:10+09:00",
+  "drive_files": 137,
+  "drive_unique_contents": 112,
+  "added": 6,
   "changed": 0,
   "removed_from_drive": 0,
   "added_paths": [
-   "covers/banner_navy.png",
-   "covers/infographic_gohyang.png"
+   "covers/2026-12-17/2026-12-17_kakaopay_news_01_cover.jpg",
+   "covers/2026-12-17/2026-12-17_kakaopay_news_02_samsung.jpg",
+   "covers/2026-12-17/2026-12-17_kakaopay_news_03_gold.jpg",
+   "covers/2026-12-17/2026-12-17_kakaopay_news_04_rates_home.jpg",
+   "covers/2026-12-17/2026-12-17_kakaopay_tistory_01_cover.jpg",
+   "covers/2026-12-17/2026-12-17_kakaopay_tistory_02_steps.jpg"
+  ],
+  "already_present_paths": [
+   "covers/2026-12-18/2026-12-18_blog07-banner-tistory.png",
+   "covers/2026-12-18/2026-12-18_blog07-banner.png",
+   "covers/2026-12-18/2026-12-18_blog07-infographic-gold.png",
+   "covers/2026-12-18/2026-12-18_blog07-infographic-mycheck.png",
+   "covers/2026-12-18/2026-12-18_blog07-infographic-rates.png",
+   "covers/2026-12-18/2026-12-18_blog07-infographic-rw.png"
   ]
  }
 }
