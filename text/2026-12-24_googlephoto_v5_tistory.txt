@@ -1,0 +1,190 @@
+<div style="max-width:820px;margin:0 auto;font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:17px;line-height:1.85;color:#1b2733;letter-spacing:-0.1px;word-break:keep-all;">
+
+<h1 style="font-size:24px;line-height:1.45;margin:0 0 16px 0;color:#0B1A2B;font-weight:700;">구글 포토 용량 비우기 | 삭제 대신 기기의 여유 공간 확보 체크리스트</h1>
+
+<div style="background:#0B1A2B;border-radius:12px;padding:24px 26px;margin:0 0 24px 0;">
+  <p style="margin:0 0 8px 0;font-size:12px;letter-spacing:1.5px;color:#8FB4D4;font-weight:600;">실전 체크리스트 · Android 기준</p>
+  <p style="margin:0 0 10px 0;font-size:20px;font-weight:700;line-height:1.5;color:#F4F8FC;">휴대폰 저장공간이 부족할 때, '삭제' 대신 <span style="color:#8FB4D4;font-weight:700;">'기기의 여유 공간 확보'</span>를 쓰면 기기 사본만 비울 수 있습니다.</p>
+  <p style="margin:0;font-size:15px;line-height:1.75;color:#B9CBDA;">누르기 전, 누르는 동안, 누른 뒤에 확인할 항목을 한 장에 모았습니다.</p>
+</div>
+
+<p style="margin:0 0 18px 0;"><img src="https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026-12-24/2026-12-21_google_photos_storage_tistory_01.jpg" alt="흰 화면이 켜진 스마트폰을 두 손으로 들고 손끝으로 누르려는 클로즈업 사진" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid #E7E9EC;" /></p>
+
+<p style="font-size:17px;line-height:1.85;margin:0 0 18px 0;">휴대폰 저장공간 경고가 떴을 때 Google 포토에서 '삭제'를 먼저 누르면 클라우드에 올라가 있던 사본까지 함께 사라진다. 순서를 바꿔 '기기의 여유 공간 확보'를 쓰면 기기만 비울 수 있다. 누르기 전, 누르는 동안, 누른 뒤에 확인할 항목을 체크리스트로 묶었다. (Android 기준)</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">① 먼저 기억할 세 줄</h2>
+
+<div style="background:#0B1A2B;border-radius:12px;padding:22px 24px;margin:0 0 28px 0;">
+  <p style="margin:0 0 10px 0;font-size:12px;letter-spacing:1.5px;color:#8FB4D4;font-weight:700;">30초 요약</p>
+  <ul style="margin:0;padding-left:18px;font-size:15px;line-height:1.85;color:#F4F8FC;">
+    <li style="margin:0 0 6px 0;">휴대폰의 남은 용량과 계정에 배정된 15GB(메일·드라이브와 공유)는 따로 움직인다.</li>
+    <li style="margin:0 0 6px 0;">포토 앱에서 삭제를 누르면 클라우드 사본과 휴대폰 사본이 동시에 사라지고, <span style="color:#8FB4D4;font-weight:700;">30일 휴지통 뒤에는 되돌릴 수 없다.</span></li>
+    <li style="margin:0;">기기만 비우려면 프로필 메뉴에서 '기기의 여유 공간 확보'를 실행한다. 백업이 끝난 사진만 지워진다.</li>
+  </ul>
+</div>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">② 누르기 전 점검표</h2>
+
+<table style="width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;margin:16px 0 12px 0;table-layout:fixed;">
+  <thead>
+    <tr style="background:#0B1A2B;">
+      <th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:10%;">순번</th>
+      <th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:24%;">확인할 것</th>
+      <th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:30%;">통과 기준</th>
+      <th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:36%;">어디서 보나</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="background:#F6F8FA;">
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;text-align:center;">1</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">앱 상단 백업 상태</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;"><span style="color:#0F4C81;font-weight:700;">'백업 완료'</span>로 표시됨</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">Google 포토 앱 상단</td>
+    </tr>
+    <tr>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;text-align:center;">2</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">중요한 사진 한 장</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">'백업됨'과 크기가 보임</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">사진 → 더보기 → 정보 → 세부정보</td>
+    </tr>
+    <tr style="background:#F6F8FA;">
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;text-align:center;">3</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">백업 계정</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">지금 쓰는 계정이 맞음</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">사진과 동영상은 한 번에 계정 하나에만 백업됨</td>
+    </tr>
+    <tr>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;text-align:center;">4</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">개별 삭제 전 확인</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">'기기에서 삭제'도 백업 상태를 먼저 봄</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">공식 도움말 권고 사항</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size:15px;line-height:1.85;margin:0 0 14px 0;color:#4A5A6A;">"사진을 삭제하기 전에 백업되었는지 확인하세요"라는 안내가 공식 문서 첫머리에 나온다. 개별 항목을 '기기에서 삭제'할 때도 같은 확인이 필요하다. (<a href="https://support.google.com/photos/answer/6193313?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 3</a>, <a href="https://support.google.com/photos/answer/6128858?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 2</a>, <a href="https://support.google.com/photos/answer/6128843?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 1</a>)</p>
+
+<div style="background:#F4F8FC;border:1px solid #E7E9EC;border-left:4px solid #0F4C81;border-radius:12px;padding:18px 20px;margin:20px 0 26px 0;">
+  <p style="margin:0 0 6px 0;font-size:13.5px;font-weight:700;color:#0F4C81;">TIP · '기기에서 삭제' 전 확인</p>
+  <p style="margin:0;font-size:15px;line-height:1.75;color:#1b2733;">클라우드 사본은 백업 완료분에만 남는다. 미백업 항목은 기기에서 지우면 남는 사본 없이 사라질 수 있다.</p>
+</div>
+
+<p style="margin:0 0 20px 0;"><img src="https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026-12-24/2026-12-21_google_photos_storage_tistory_02.png" alt="Google 포토 앱에서 프로필 사진 또는 이니셜을 거쳐 기기의 여유 공간 확보를 누르는 5단계 경로 카드" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid #E7E9EC;" /></p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">③ 실행 순서 5단계</h2>
+
+<ol style="margin:0 0 14px 0;padding-left:22px;font-size:16px;line-height:1.9;">
+  <li style="margin:0 0 6px 0;">Android 휴대전화에서 Google 포토 앱을 연다.</li>
+  <li style="margin:0 0 6px 0;">오른쪽 위의 프로필 사진 또는 이니셜을 탭한다.</li>
+  <li style="margin:0 0 6px 0;"><span style="color:#0F4C81;font-weight:700;">'기기의 여유 공간 확보'</span>를 탭한다.</li>
+  <li style="margin:0 0 6px 0;">화면에 표시된 확보 가능 용량을 확인하고 <span style="color:#0F4C81;font-weight:700;">'기기에서 여유 공간 [x] 확보'</span>를 탭한다.</li>
+  <li style="margin:0;">Google 포토 앱 또는 photos.google.com에서 사진이 그대로 남아 있는지 확인한다.</li>
+</ol>
+
+<p style="font-size:15px;line-height:1.85;margin:0 0 18px 0;color:#4A5A6A;">(<a href="https://support.google.com/photos/answer/6128843?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 1</a>)</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">④ 누른 뒤 확인 사항</h2>
+
+<ul style="margin:0 0 14px 0;padding-left:20px;font-size:16px;line-height:1.85;">
+  <li style="margin:0 0 8px 0;"><span style="color:#0F4C81;font-weight:700;">30일</span>이 지나지 않은 항목은 기기에도 그대로 남을 때가 있다. 클라우드 라이브러리에는 계속 백업되어 있으니 실패로 볼 필요 없다.</li>
+  <li style="margin:0 0 8px 0;">기본 갤러리 앱에서 보거나 인터넷이 끊겼거나 포토 앱에 로그인하지 않은 상태라면, 지운 사진이 화면에 뜨지 않는다. 앱이나 웹에서 확인한다.</li>
+  <li style="margin:0;">갤러리 앱 휴지통에 항목이 남아 있으면 되살릴 수 있다. 제조사마다 방식이 다르므로 기기 안내를 따른다.</li>
+</ul>
+
+<p style="font-size:15px;line-height:1.85;margin:0 0 18px 0;color:#4A5A6A;">(<a href="https://support.google.com/photos/answer/6128843?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 1</a>)</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">⑤ 헷갈리는 버튼 비교</h2>
+
+<table style="width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;margin:16px 0 12px 0;table-layout:fixed;">
+  <thead>
+    <tr style="background:#0B1A2B;">
+      <th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:18%;">버튼</th>
+      <th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:20%;">기기 사본</th>
+      <th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:30%;">클라우드 사본</th>
+      <th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:32%;">유의점</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="background:#F6F8FA;">
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;font-weight:600;">삭제</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">사라짐</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;"><span style="color:#D9381E;font-weight:700;">30일 뒤 완전 삭제</span></td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">백업 켠 다른 기기에서도 삭제</td>
+    </tr>
+    <tr>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;font-weight:600;">기기의 여유 공간 확보</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">백업 완료분만 사라짐</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;"><span style="color:#0F4C81;font-weight:700;">그대로</span></td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">계정 용량은 줄지 않음</td>
+    </tr>
+    <tr style="background:#F6F8FA;">
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;font-weight:600;">기기에서 삭제</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">선택한 항목만 사라짐</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;"><span style="color:#D9381E;font-weight:700;">백업 완료분만 남음.</span> 미백업 항목은 같이 지워질 수 있음</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">사진 선택 → 더보기 → 기기에서 삭제</td>
+    </tr>
+    <tr>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;font-weight:600;">백업 실행취소</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">남아 있음</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">그 기기 백업만 삭제</td>
+      <td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">자동 백업 중지, 앨범·공유 앨범·검색·추억에서도 빠짐, 잠긴 폴더와 기기 폴더도 대상</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size:15px;line-height:1.85;margin:0 0 18px 0;color:#4A5A6A;">(<a href="https://support.google.com/photos/answer/6128858?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 2</a>, <a href="https://support.google.com/photos/answer/6193313?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 3</a>, <a href="https://support.google.com/photos/answer/6220791?hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 4</a>)</p>
+
+<h3 style="font-size:17px;line-height:1.5;margin:28px 0 12px 0;color:#0B1A2B;font-weight:700;">'백업 실행취소'와 용량 정리에서 놓치기 쉬운 점</h3>
+
+<div style="background:#FDF3F1;border:1px solid #E7E9EC;border-left:4px solid #D9381E;border-radius:12px;padding:18px 20px;margin:0 0 20px 0;">
+  <p style="margin:0 0 6px 0;font-size:13.5px;font-weight:700;color:#D9381E;">주의 · 백업 실행취소의 영향 범위</p>
+  <p style="margin:0;font-size:15px;line-height:1.75;color:#1b2733;">백업 실행취소를 하면 삭제 대상에 잠긴 폴더와 기기 폴더의 사진·동영상까지 들어가고, 그 기기의 자동 백업이 꺼진다. 같은 계정으로 다른 기기에서 백업이 켜져 있다면 항목이 다시 올라올 수도 있다. (<a href="https://support.google.com/photos/answer/6128858?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 2</a>)</p>
+</div>
+
+<ul style="margin:0 0 18px 0;padding-left:20px;font-size:16px;line-height:1.85;">
+  <li style="margin:0 0 8px 0;">'저장용량 복구'는 이미 원본 화질로 올려 둔 항목을 저장용량 절약으로 바꾸는 도구다. <span style="color:#0F4C81;font-weight:700;">16MP(사진)와 1080p(동영상)는 해상도 조정 기준</span>이고, 기준을 넘는 항목은 그 해상도에 맞게 줄어든다. 기준을 넘지 않아도 저장용량 절약에서는 사진이 .jpg 등 다른 형식으로 바뀌며 압축될 수 있다. 반대로 mpf(다중 사진) 형식 JPG 등 일부 사진은 압축되지 않고 원본 크기로 남는다. 2021-06-01보다 앞서 '고화질'로 올려 둔 파일은 원래부터 차감 대상이 아니다. 실행은 하루 한 차례만 가능하고, 앞으로 올릴 사진의 화질 설정과는 무관하다. (<a href="https://support.google.com/photos/answer/6220791?hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 4</a>)</li>
+  <li style="margin:0;">대량 삭제 후 계정 용량 표시가 바뀌려면 보통 이틀에서 사흘(48~72시간)이 필요하다. (<a href="https://support.google.com/accounts/answer/9312312?hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 5</a>)</li>
+</ul>
+
+<p style="margin:0 0 20px 0;"><img src="https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026-12-24/2026-12-21_google_photos_storage_tistory_03.png" alt="누르기 전 3가지, 누른 뒤 3가지, 하지 말 것 3가지를 한 장에 담은 점검표 도해" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid #E7E9EC;" /></p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">⑥ 하지 말아야 할 세 가지</h2>
+
+<ul style="margin:0 0 18px 0;padding-left:20px;font-size:16px;line-height:1.85;">
+  <li style="margin:0 0 8px 0;">포토 앱에서 <span style="color:#D9381E;font-weight:700;">'삭제'</span>를 눌러 클라우드 사본까지 지우지 않는다.</li>
+  <li style="margin:0 0 8px 0;">휴지통 비우기와 완전 삭제는 복원이 안 된다.</li>
+  <li style="margin:0;">계정 용량을 줄이려고 '기기의 여유 공간 확보'를 누르지 않는다.</li>
+</ul>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">⑦ 짧은 질문 3개</h2>
+
+<h3 style="font-size:17px;line-height:1.5;margin:24px 0 8px 0;color:#0B1A2B;font-weight:700;">Q. 30일 미만 사진이 남아 있으면 실패인가?</h3>
+<p style="font-size:16px;line-height:1.85;margin:0 0 14px 0;">아니다. 최근 항목은 기기에 남을 수 있고, 클라우드에는 계속 백업된다. (<a href="https://support.google.com/photos/answer/6128843?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 1</a>)</p>
+
+<h3 style="font-size:17px;line-height:1.5;margin:24px 0 8px 0;color:#0B1A2B;font-weight:700;">Q. 기본 갤러리에서 사진이 안 보이면?</h3>
+<p style="font-size:16px;line-height:1.85;margin:0 0 14px 0;">정상이다. 기본 갤러리, 오프라인, 앱 미로그인 상태에서는 표시되지 않으므로 포토 앱이나 photos.google.com에서 확인한다. (<a href="https://support.google.com/photos/answer/6128843?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 1</a>)</p>
+
+<h3 style="font-size:17px;line-height:1.5;margin:24px 0 8px 0;color:#0B1A2B;font-weight:700;">Q. 백업 화질은 무엇을 고르나?</h3>
+<p style="font-size:16px;line-height:1.85;margin:0 0 14px 0;">원본 화질은 촬영 해상도 그대로 저장한다. 저장용량 절약에서는 사진 16MP·동영상 1080p가 해상도 조정 기준이다. 기준을 넘으면 그 해상도에 맞게 줄고, 기준 아래 사진도 .jpg 등으로 압축·변환될 수 있다. 둘 다 계정 용량을 쓰며, 2021년 6월 1일 전 고화질 업로드분은 차감되지 않는다. (<a href="https://support.google.com/photos/answer/6220791?hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">공식 4</a>)</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">⑧ 참고 자료</h2>
+
+<ul style="margin:0 0 18px 0;padding-left:20px;font-size:15px;line-height:1.85;">
+  <li style="margin:0 0 6px 0;">기기 여유 공간 확보 안내: <a href="https://support.google.com/photos/answer/6128843?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">https://support.google.com/photos/answer/6128843?co=GENIE.Platform%3DAndroid&amp;hl=ko</a></li>
+  <li style="margin:0 0 6px 0;">사진 삭제 도움말: <a href="https://support.google.com/photos/answer/6128858?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">https://support.google.com/photos/answer/6128858?co=GENIE.Platform%3DAndroid&amp;hl=ko</a></li>
+  <li style="margin:0 0 6px 0;">백업 방법 안내: <a href="https://support.google.com/photos/answer/6193313?co=GENIE.Platform%3DAndroid&amp;hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">https://support.google.com/photos/answer/6193313?co=GENIE.Platform%3DAndroid&amp;hl=ko</a></li>
+  <li style="margin:0 0 6px 0;">백업 화질 안내: <a href="https://support.google.com/photos/answer/6220791?hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">https://support.google.com/photos/answer/6220791?hl=ko</a></li>
+  <li style="margin:0 0 6px 0;">계정 스토리지 안내: <a href="https://support.google.com/accounts/answer/9312312?hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">https://support.google.com/accounts/answer/9312312?hl=ko</a></li>
+  <li style="margin:0 0 6px 0;">활동 및 용량 정책: <a href="https://support.google.com/photos/answer/10100180?hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">https://support.google.com/photos/answer/10100180?hl=ko</a></li>
+  <li style="margin:0;">용량 관리 도움말: <a href="https://support.google.com/photos/answer/9284827?hl=ko" target="_blank" rel="noopener" style="color:#0F4C81;text-decoration:none;font-weight:600;">https://support.google.com/photos/answer/9284827?hl=ko</a></li>
+</ul>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">⑨ 마무리</h2>
+
+<div style="background:#0B1A2B;border-radius:12px;padding:24px 26px;margin:0 0 24px 0;">
+  <p style="margin:0;font-size:16px;line-height:1.85;color:#F4F8FC;">앱 상단에서 <span style="color:#8FB4D4;font-weight:700;">'백업 완료'</span>를 확인한 뒤 프로필 메뉴의 <span style="color:#8FB4D4;font-weight:700;">'기기의 여유 공간 확보'</span>를 실행하고, 마지막으로 photos.google.com에서 항목이 남아 있는지 본다. 급할수록 삭제 버튼보다 이 세 단계를 먼저 떠올린다.</p>
+</div>
+
+<p style="font-size:13px;line-height:1.7;color:#6C7A89;margin:24px 0 0 0;border-top:1px solid #E7E9EC;padding-top:12px;"><em>확인일 2026-12-21(KST) · Android · 출처는 Google 공식 고객센터.</em></p>
+
+</div>
