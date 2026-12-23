@@ -1,0 +1,129 @@
+<div style="max-width:820px;margin:0 auto;font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:17px;line-height:1.85;color:#1b2733;letter-spacing:-0.1px;word-break:keep-all;">
+
+<h1 style="font-size:24px;line-height:1.45;margin:0 0 16px 0;color:#0B1A2B;font-weight:700;">구스 다운 점퍼 9종 실측 비교 | 35만 9천 원 최저가가 보온성 최상위 등급</h1>
+
+<div style="background:#0B1A2B;border-radius:12px;padding:24px 26px;margin:0 0 24px 0;">
+  <p style="margin:0 0 8px 0;font-size:12px;letter-spacing:1.5px;color:#8FB4D4;font-weight:600;">구스 다운 9종 · 실측 비교</p>
+  <p style="margin:0 0 10px 0;font-size:20px;font-weight:700;line-height:1.5;color:#F4F8FC;">가장 싼 <span style="color:#8FB4D4;font-weight:700;">35만 9천 원</span>이 보온성 최상위 등급, 가장 비싼 55만 9천 원은 한 단계 아래.</p>
+  <p style="margin:0;font-size:15px;line-height:1.75;color:#B9CBDA;">영하 1℃에서 마네킹 체온을 35℃로 유지하는 전력량으로 잰 보온성과 가격·충전재·필파워·거위털 함량을 한 표에 정리했습니다.</p>
+</div>
+
+<p style="margin:0 0 18px 0;"><img src="https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026-12-24/2026-12-24_goosedown_00_cover.jpg" alt="구스 다운 점퍼 9종의 가격·보온성 등급·충전재·필파워를 한 표로 정리한 비교 표지" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid #E7E9EC;" /></p>
+
+<p style="margin:0 0 14px 0;">구스 다운 점퍼 9종을 같은 조건에서 비교한 실측 결과다. 영하 1℃ 환경에서 써멀마네킹의 표면을 35℃로 유지하는 데 드는 전력량으로 보온성을 쟀다. 결론부터 말하면 <strong>가장 싼 35만 9천 원 제품이 가장 비싼 55만 9천 원 제품보다 보온성 등급이 높았다</strong>.</p>
+
+<p style="margin:0 0 18px 0;font-size:15px;color:#3A4A5C;">가격을 먼저 보려면 → <a href="https://www.coupang.com/np/search?q=%EB%82%B4%EC%85%94%EB%84%90%EC%A7%80%EC%98%A4%EA%B7%B8%EB%9E%98%ED%94%BD%20%EA%B3%A8%EB%93%A0%EB%AA%B0%20%ED%9B%84%EB%94%94%20%EA%B5%AC%EC%8A%A4%EB%8B%A4%EC%9A%B4%20%EC%A0%90%ED%8D%BC" target="_blank" rel="noopener sponsored" style="color:#0F4C81;font-weight:700;text-decoration:underline;">내셔널지오그래픽 골든몰 후디 구스다운 점퍼</a></p>
+
+<div style="background:#F4F8FC;border-left:5px solid #0B1A2B;border-radius:10px;padding:18px 22px;margin:0 0 28px 0;">
+  <p style="margin:0 0 8px 0;font-size:15px;font-weight:700;color:#0B1A2B;">30초 요약</p>
+  <ul style="margin:0;padding:0 0 0 18px;font-size:16px;line-height:1.8;">
+    <li>보온성 최상위(★★★)는 2종 — <strong>내셔널지오그래픽 골든몰 후디(359,000원)</strong>, <strong>케이투 에어로스피어(439,000원)</strong></li>
+    <li>가장 비싼 <strong>노스페이스 퀀텀 눕시(559,000원)</strong>는 ★★(양호), 필파워는 717로 공동 1위</li>
+    <li>충전재가 가장 적은 <strong>스노우피크(146g)</strong>는 ★(보통), 거위털 함량은 9종 모두 82.0~83.6%로 기준(80% 이상) 충족</li>
+  </ul>
+</div>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">① 9종 가격·보온성 한 표</h2>
+
+<p style="margin:0 0 18px 0;"><img src="https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026-12-24/2026-12-24_goosedown_01_price.png" alt="가격이 낮은 순서대로 9종 구스 다운 점퍼의 가격과 보온성 등급을 늘어놓은 비교 카드" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid #E7E9EC;" /></p>
+
+<table border="1" cellpadding="7" cellspacing="0" style="border-collapse:collapse;width:100%;font-size:14px;line-height:1.55;border:1px solid #D8DEE6;">
+  <thead>
+    <tr style="background:#0B1A2B;color:#F4F8FC;">
+      <th align="left" style="padding:8px;font-weight:700;">브랜드</th>
+      <th align="left" style="padding:8px;font-weight:700;">제품</th>
+      <th align="right" style="padding:8px;font-weight:700;">정가</th>
+      <th align="center" style="padding:8px;font-weight:700;">보온성</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">내셔널지오그래픽</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;">골든몰 후디 구스다운 점퍼</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;white-space:nowrap;">359,000원</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:center;"><span style="display:inline-block;background:#E6F7F0;color:#0E6B52;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap;">★★★</span></td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">네파</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;">업사이폰 윈드스토퍼 다운자켓</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;white-space:nowrap;">419,000원</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:center;"><span style="display:inline-block;background:#EDF2F9;color:#0B1A2B;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap;">★★</span></td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">노스페이스</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;"><a href="https://www.coupang.com/np/search?q=%EB%85%B8%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%20%ED%80%80%ED%85%80%20%EB%88%95%EC%8B%9C%20%EB%8B%A4%EC%9A%B4%20%EC%9E%90%EC%BC%93" target="_blank" rel="noopener sponsored" style="color:#0F4C81;font-weight:700;text-decoration:underline;">남성 퀀텀 눕시 다운 자켓</a></td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;white-space:nowrap;">559,000원</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:center;"><span style="display:inline-block;background:#EDF2F9;color:#0B1A2B;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap;">★★</span></td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">디스커버리익스페디션</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;">레스터G 구스다운 숏패딩</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;white-space:nowrap;">379,000원</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:center;"><span style="display:inline-block;background:#EDF2F9;color:#0B1A2B;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap;">★★</span></td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">밀레</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;">퍼텍스 시테 다운</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;white-space:nowrap;">379,000원</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:center;"><span style="display:inline-block;background:#EDF2F9;color:#0B1A2B;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap;">★★</span></td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">블랙야크</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;">카르카 WSP 다운자켓#1</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;white-space:nowrap;">519,000원</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:center;"><span style="display:inline-block;background:#EDF2F9;color:#0B1A2B;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap;">★★</span></td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">스노우피크</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;">에어 플렉스 7D 미들 구스 다운 자켓</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;white-space:nowrap;">399,000원</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:center;"><span style="display:inline-block;background:#FFF4DB;color:#7A5200;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap;">★</span></td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">아이더</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;">그래티넘 후디드 퍼퍼 구스 다운 자켓</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;white-space:nowrap;">399,000원</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:center;"><span style="display:inline-block;background:#EDF2F9;color:#0B1A2B;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap;">★★</span></td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">케이투</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;"><a href="https://www.coupang.com/np/search?q=%EC%BC%80%EC%9D%B4%ED%88%AC%20%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%94%BC%EC%96%B4%20%EA%B5%AC%EC%8A%A4%EB%8B%A4%EC%9A%B4" target="_blank" rel="noopener sponsored" style="color:#0F4C81;font-weight:700;text-decoration:underline;">에어로스피어</a></td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;white-space:nowrap;">439,000원</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:center;"><span style="display:inline-block;background:#E6F7F0;color:#0E6B52;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap;">★★★</span></td></tr>
+  </tbody>
+</table>
+
+<p style="margin:10px 0 0 0;font-size:13px;color:#6C7A89;">보온성 등급: ★★★ 상대적으로 우수 · ★★ 양호 · ★ 보통. 정가는 공식 홈페이지 기준이며 판매처·시점에 따라 다를 수 있다. 제품 이름을 누르면 쿠팡 검색으로 이동한다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">② 보온성 최상위 등급은 딱 2종</h2>
+
+<p style="margin:0 0 18px 0;"><img src="https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026-12-24/2026-12-24_goosedown_02_winners.png" alt="보온성 최상위 등급을 받은 내셔널지오그래픽 골든몰 후디와 케이투 에어로스피어를 정리한 카드" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid #E7E9EC;" /></p>
+
+<p style="margin:0 0 14px 0;">등급은 절대 점수 순위가 아니라 3단계 상대 평가다. 최상위(★★★) 2종, 양호(★★) 6종, 보통(★) 1종으로 갈렸다. 최저가인 내셔널지오그래픽과 케이투가 나란히 최상위 등급을 받았다.</p>
+
+<div style="background:#F4F8FC;border-radius:10px;padding:16px 20px;margin:0 0 26px 0;font-size:15px;line-height:1.8;">
+  <p style="margin:0 0 4px 0;"><strong>★★★ 상대적으로 우수</strong> — 내셔널지오그래픽, 케이투</p>
+  <p style="margin:0 0 4px 0;"><strong>★★ 양호</strong> — 디스커버리익스페디션, 밀레, 아이더, 네파, 노스페이스, 블랙야크</p>
+  <p style="margin:0;"><strong>★ 보통</strong> — 스노우피크</p>
+</div>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">③ 충전재 많다고 더 따뜻한 건 아니다</h2>
+
+<p style="margin:0 0 18px 0;"><img src="https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026-12-24/2026-12-24_goosedown_03_fill.png" alt="9종 구스 다운 점퍼의 충전재 무게 146~280g과 필파워 660~717을 비교한 카드" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid #E7E9EC;" /></p>
+
+<ul style="margin:0 0 18px 0;padding:0 0 0 18px;font-size:16px;line-height:1.85;">
+  <li>충전재가 가장 많은 <strong>디스커버리익스페디션(280g)</strong>은 ★★, 가장 적은 <strong>스노우피크(146g)</strong>는 ★ — 무게만으로 등급이 갈리지는 않았다.</li>
+  <li>필파워(충전도) 공동 1위는 <strong>717</strong>의 노스페이스·케이투. 그런데 노스페이스는 보온성 ★★에 그쳤다.</li>
+  <li>필파워 최저는 <strong>블랙야크 660</strong>, 최고는 717로 9종 전체가 660~717 범위였다.</li>
+</ul>
+
+<table border="1" cellpadding="7" cellspacing="0" style="border-collapse:collapse;width:100%;font-size:14px;line-height:1.55;border:1px solid #D8DEE6;">
+  <thead>
+    <tr style="background:#0B1A2B;color:#F4F8FC;">
+      <th align="left" style="padding:8px;font-weight:700;">브랜드</th>
+      <th align="right" style="padding:8px;font-weight:700;">충전재</th>
+      <th align="right" style="padding:8px;font-weight:700;">필파워</th>
+      <th align="right" style="padding:8px;font-weight:700;">거위털</th>
+      <th align="right" style="padding:8px;font-weight:700;">솜털</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">내셔널지오그래픽</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">240g</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">714</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">83.5%</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">80.8%</td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">네파</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">252g</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">685</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">82.1%</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">81.3%</td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">노스페이스</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">245g</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">717</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">83.3%</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">83.0%</td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">디스커버리익스페디션</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">280g</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">701</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">83.6%</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">82.7%</td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">밀레</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">232g</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">680</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">82.0%</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">81.0%</td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">블랙야크</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">236g</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">660</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">82.0%</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">80.8%</td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">스노우피크</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">146g</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">705</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">82.3%</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">80.7%</td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">아이더</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">254g</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">710</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">82.6%</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">80.7%</td></tr>
+    <tr><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;font-weight:700;color:#0B1A2B;">케이투</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">266g</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">717</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">83.5%</td><td style="padding:7px 8px;border-bottom:1px solid #E7E9EC;text-align:right;">82.1%</td></tr>
+  </tbody>
+</table>
+
+<p style="margin:10px 0 0 0;font-size:13px;color:#6C7A89;">충전재·제품 무게는 100 또는 L 사이즈 기준. 필파워는 충전도(in³/30g) 값이며, 숫자가 클수록 잘 부풀어 복원력이 좋다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">④ 거위털 함량은 9종 모두 기준 충족</h2>
+
+<p style="margin:0 0 18px 0;"><img src="https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026-12-24/2026-12-24_goosedown_04_goosedown.png" alt="거위털 함량 82.0~83.6%와 솜털 비율 80.7~83.0%, 표시 개선 필요 3개 브랜드를 정리한 카드" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid #E7E9EC;" /></p>
+
+<ul style="margin:0 0 18px 0;padding:0 0 0 18px;font-size:16px;line-height:1.85;">
+  <li>거위털 함량은 <strong>82.0~83.6%</strong>로 9종 모두 기준(80% 이상)을 넘었다. 솜털 비율도 80.7~83.0%로 표시치(80%) 이상.</li>
+  <li>작년 조사에서는 24개 중 5개가 거위털 함량 기준에 못 미쳤고, 그중 2개는 오리털 제품이었다.</li>
+  <li>표시 개선이 필요한 브랜드는 <strong>내셔널지오그래픽·밀레·블랙야크</strong> 3곳(보강용 합성섬유 사용 부위 표시 등)으로, 2027년 생산분부터 개선할 예정이다.</li>
+  <li>지퍼 내구성, 마찰·일광 견뢰도, 내세탁성, 안전성(폼알데하이드·아릴아민·pH)은 9종 모두 적합했다.</li>
+</ul>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">⑤ 어떤 제품을 골라야 할까</h2>
+
+<p style="margin:0 0 14px 0;">보온성만 보면 답은 간단하다. 최저가와 최상위 등급을 둘 다 챙기려면 <strong>내셔널지오그래픽 골든몰 후디(359,000원)</strong>, 충전재와 필파워까지 넉넉한 쪽을 원하면 <strong>케이투 에어로스피어(439,000원)</strong>다.</p>
+
+<div style="background:#0B1A2B;border-radius:12px;padding:22px 24px;margin:0 0 20px 0;">
+  <p style="margin:0 0 10px 0;font-size:16px;line-height:1.8;color:#F4F8FC;">가장 비싼 <span style="color:#8FB4D4;font-weight:700;">노스페이스 퀀텀 눕시(559,000원)</span>는 필파워 공동 1위(717)이지만 보온성 등급은 ★★(양호). 가격표만 보고 고르면 손해를 볼 수 있다.</p>
+  <p style="margin:0;font-size:14px;line-height:1.7;color:#B9CBDA;">정리: 가격·보온성 → 내셔널지오그래픽 골든몰 후디 · 충전재·필파워 → 케이투 에어로스피어 · 20만 원 더 비싼 노스페이스는 필파워 1위</p>
+</div>
+
+<div style="text-align:center;margin:22px 0 10px 0;">
+  <a href="https://link.coupang.com/a/i5P7IOoDNk" target="_blank" rel="noopener sponsored" style="display:inline-block;background:#D9381E;color:#FFFFFF;font-size:17px;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:10px;">쿠팡 오늘의 특가 보기 →</a>
+</div>
+
+<p style="margin:0 0 26px 0;font-size:13px;color:#6C7A89;text-align:center;">이 글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+
+<p style="font-size:13px;line-height:1.7;color:#6C7A89;margin:24px 0 0 0;border-top:1px solid #E7E9EC;padding-top:12px;"><em>확인일 2026-12-24(KST) · 사이즈 100 또는 L 기준 · 정가는 공식 홈페이지 기준입니다.</em></p>
+
+</div>
