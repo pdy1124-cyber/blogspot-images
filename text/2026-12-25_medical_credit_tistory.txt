@@ -1,0 +1,77 @@
+<div style="max-width:820px;margin:0 auto;font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:17px;line-height:1.85;color:#1b2733;letter-spacing:-0.1px;word-break:keep-all;">
+
+<h1 style="font-size:24px;line-height:1.45;margin:0 0 16px 0;color:#0B1A2B;font-weight:700;">의료비 세액공제 2026 | 총급여 3% 넘으면 15%, 안경·산후조리원·난임은 공제율이 다릅니다</h1>
+
+<div style="background:#0B1A2B;border-radius:12px;padding:24px 26px;margin:0 0 24px 0;">
+  <p style="margin:0 0 8px 0;font-size:12px;letter-spacing:1.5px;color:#8FB4D4;font-weight:600;">연말정산 체크리스트 · 2026년 지출분</p>
+  <p style="margin:0 0 10px 0;font-size:20px;font-weight:700;line-height:1.5;color:#F4F8FC;">병원비·약값·안경값은 총급여의 <span style="color:#8FB4D4;font-weight:700;">3%를 넘긴 금액부터</span> 세금에서 빠집니다.</p>
+  <p style="margin:0;font-size:15px;line-height:1.75;color:#B9CBDA;">한도와 공제율, 문턱 계산, 공제되는 비용과 빠지는 비용을 한 장에 정리했습니다.</p>
+</div>
+
+<p style="margin:0 0 20px 0;"><img src="https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026-12-25/2026-12-25_medical_credit_tistory_00_cover.jpg" alt="흰 영수증과 붉은 십자 표시, 동전을 그린 의료비 세액공제 대표 일러스트" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid #E7E9EC;" /></p>
+
+<p style="font-size:17px;line-height:1.85;margin:0 0 18px 0;">병원비와 약값, 안경값까지 한 해 동안 꽤 썼는데 연말정산에서 얼마나 돌려받는지 헷갈리는 분이 많습니다. 의료비 세액공제는 쓴 금액 전체가 아니라 <strong>총급여의 3%를 넘긴 금액</strong>에만 공제율을 곱해 세금에서 빼주는 제도입니다. 2026년 귀속 기준으로 한도와 공제율, 계산 예시, 놓치기 쉬운 항목을 순서대로 정리했습니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">① 먼저 기억할 세 줄</h2>
+
+<div style="background:#0B1A2B;border-radius:12px;padding:22px 24px;margin:0 0 28px 0;">
+  <p style="margin:0 0 10px 0;font-size:12px;letter-spacing:1.5px;color:#8FB4D4;font-weight:700;">30초 요약</p>
+  <ul style="margin:0;padding-left:18px;font-size:15px;line-height:1.85;color:#F4F8FC;">
+    <li style="margin:0 0 6px 0;">2026년 1월 1일부터 12월 31일까지 <strong>실제로 결제한 금액</strong>이 대상입니다. 진료일이 아니라 돈을 낸 날이 기준입니다.</li>
+    <li style="margin:0 0 6px 0;">총급여의 3%를 넘는 금액부터 공제 대상입니다. 기본 공제율은 15%, 난임시술비는 30%, 미숙아·선천성이상아는 20%입니다.</li>
+    <li style="margin:0;">일반 부양가족 의료비는 합쳐서 연 700만원까지, 본인·65세 이상·6세 이하·장애인 의료비는 한도 없이 공제됩니다.</li>
+  </ul>
+</div>
+
+<p style="margin:0 0 20px 0;"><img src="https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026-12-25/2026-12-25_medical_credit_tistory_01_limits.png" alt="의료비 세액공제 대상별 한도와 공제율을 6줄로 정리한 카드" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid #E7E9EC;" /></p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">② 한도와 공제율 — 대상별로 다릅니다</h2>
+
+<table style="width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;margin:16px 0 20px 0;table-layout:fixed;"><thead><tr style="background:#0B1A2B;"><th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:48%;">구분</th><th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:30%;">공제 대상 금액 한도</th><th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:22%;">세액공제율</th></tr></thead><tbody><tr style="background:#F6F8FA;"><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">일반 부양가족 의료비</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">합쳐서 연 700만원</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;"><span style="color:#0F4C81;font-weight:700;">15%</span></td></tr><tr><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">본인, 65세 이상, 6세 이하, 장애인, 산정특례 등록자</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">한도 없음</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;"><span style="color:#0F4C81;font-weight:700;">15%</span></td></tr><tr style="background:#F6F8FA;"><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">미숙아·선천성이상아 의료비</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">한도 없음</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;"><span style="color:#0F4C81;font-weight:700;">20%</span></td></tr><tr><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">난임시술비</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">한도 없음</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;"><span style="color:#0F4C81;font-weight:700;">30%</span></td></tr><tr style="background:#F6F8FA;"><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">산후조리원 비용</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">출산 1회당 200만원</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;"><span style="color:#0F4C81;font-weight:700;">15%</span></td></tr><tr><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">시력보정용 안경·콘택트렌즈</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">1인당 연 50만원</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;"><span style="color:#0F4C81;font-weight:700;">15%</span></td></tr></tbody></table>
+
+<p style="font-size:17px;line-height:1.85;margin:0 0 18px 0;">표에서 가장 헷갈리는 부분은 '700만원 한도'입니다. 700만원을 세금으로 돌려받는다는 뜻이 아니라, <strong>공제율을 곱하기 전의 공제 대상 의료비가 700만원</strong>이라는 뜻입니다. 일반 부양가족 의료비 700만원에 15%를 곱하면 세금 105만원이 줄어듭니다. 그리고 이 한도는 부양가족 한 명당이 아니라 그해 일반 부양가족 의료비를 <strong>모두 합친 금액</strong>에 걸립니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">③ 총급여의 3%, 문턱부터 빼야 합니다</h2>
+
+<p style="font-size:17px;line-height:1.85;margin:0 0 18px 0;">의료비 세액공제는 쓴 금액 전부에 15%를 곱하는 게 아닙니다. 먼저 총급여액의 3%를 빼고, 남은 금액에만 공제율을 적용합니다. 총급여 4,000만원이면 문턱은 120만원, 총급여 5,000만원이면 150만원입니다. 이 문턱은 한 해 동안 <strong>한 번만</strong> 뺍니다.</p>
+
+<ul style="margin:0 0 18px 0;padding-left:18px;font-size:16px;line-height:1.85;">
+  <li style="margin:0 0 8px 0;"><strong>본인 의료비 300만원, 총급여 4,000만원</strong> → 300만원 − 문턱 120만원 = 180만원 → 180만원 × 15% = <strong>세금 27만원</strong>이 줄어듭니다.</li>
+  <li style="margin:0;"><strong>부모님 의료비 1,000만원, 총급여 5,000만원</strong> → 1,000만원 − 문턱 150만원 = 850만원 → 일반 부양가족 한도 700만원을 넘으므로 700만원 × 15% = <strong>세금 105만원</strong>이 줄어듭니다.</li>
+</ul>
+
+<p style="margin:0 0 20px 0;"><img src="https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026-12-25/2026-12-25_medical_credit_tistory_02_calc.png" alt="총급여 3% 문턱을 빼는 계산 예시 두 가지를 정리한 카드" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid #E7E9EC;" /></p>
+
+<p style="font-size:17px;line-height:1.85;margin:0 0 18px 0;">공제 대상 의료비가 여러 종류라면 문턱은 한도가 있는 일반 부양가족 의료비에서 먼저 채우고, 모자라면 한도가 없는 의료비, 미숙아·선천성이상아, 난임시술비 순서로 뺍니다. 그리고 의료비 세액공제는 <strong>내야 할 세금에서 빼주는 것</strong>이라, 낼 세금이 남아 있어야 실제 효과가 있습니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">④ 공제되는 비용, 안 되는 비용</h2>
+
+<table style="width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;margin:16px 0 20px 0;table-layout:fixed;"><thead><tr style="background:#0B1A2B;"><th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:50%;">공제되는 비용</th><th style="color:#FFFFFF;font-weight:700;padding:12px 10px;text-align:left;font-size:14px;border:1px solid #0B1A2B;width:50%;">공제되지 않는 비용</th></tr></thead><tbody><tr style="background:#F6F8FA;"><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">병원 진료비·입원비</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">실손보험 등으로 돌려받은 금액</td></tr><tr><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">치과 치료비·임플란트</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">본인부담상한제 사후환급금</td></tr><tr style="background:#F6F8FA;"><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">치료 목적의 한의원 진료비</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">해외 의료기관에 낸 비용</td></tr><tr><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">처방받은 의약품·약국 구입비</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">간병인에게 준 비용</td></tr><tr style="background:#F6F8FA;"><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">건강검진비, 라식·라섹, 스케일링</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">미용·성형 수술비</td></tr><tr><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">보청기·장애인 보장구, 처방 의료기기</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">건강증진용 의약품(보약 등)</td></tr><tr style="background:#F6F8FA;"><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">임신 중 검사비·분만비, 노인장기요양 본인부담금</td><td style="padding:11px 10px;border:1px solid #D8DFE6;font-size:14px;vertical-align:top;">치료가 아닌 목적의 지출</td></tr></tbody></table>
+
+<p style="font-size:17px;line-height:1.85;margin:0 0 18px 0;">이 밖에 산후조리원 비용(출산 1회당 200만원)과 시력보정용 안경·콘택트렌즈(1인당 연 50만원)도 공제 대상입니다. 반대로 실손보험에서 이미 돌려받은 금액을 그대로 넣으면 나중에 공제액이 깎이므로, 보험금 청구 내역과 함께 확인하는 편이 안전합니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">⑤ 놓치기 쉬운 것 네 가지</h2>
+
+<ol style="margin:0 0 18px 0;padding-left:20px;font-size:16px;line-height:1.85;">
+  <li style="margin:0 0 8px 0;"><strong>부모님이 65세 미만이거나 소득이 있어도 의료비는 공제 대상</strong>입니다. 의료비 세액공제는 기본공제 대상자라면 나이와 소득 제한을 받지 않습니다.</li>
+  <li style="margin:0 0 8px 0;"><strong>기본공제에서 빠진 배우자의 의료비</strong>도 근로자 본인이 공제받을 수 있습니다. 소득금액 100만원을 넘어 배우자를 기본공제에서 빼야 했더라도 의료비는 따로 챙길 수 있습니다.</li>
+  <li style="margin:0 0 8px 0;"><strong>안경·콘택트렌즈는 영수증을 직접 챙겨야</strong> 합니다. 연말정산 간소화 자료에 안 잡힐 수 있어, 성명과 시력교정용이라는 확인이 적힌 구입처 영수증이 필요합니다.</li>
+  <li style="margin:0;"><strong>나이는 연말 기준으로 따집니다.</strong> 6세 이하는 2026년 1월 1일, 65세 이상은 2026년 12월 31일을 기준으로 판단합니다.</li>
+</ol>
+
+<h2 style="font-size:20px;line-height:1.45;margin:36px 0 14px 0;padding:0 0 8px 0;border-bottom:1px solid #E7E9EC;color:#0B1A2B;font-weight:700;">⑥ 12월 31일 전에 확인할 것</h2>
+
+<ul style="margin:0 0 18px 0;padding-left:18px;font-size:16px;line-height:1.85;">
+  <li style="margin:0 0 8px 0;">올해 낸 병원비·약값·안경값 영수증을 한곳에 모아둡니다. 결제일이 2026년 안이어야 올해 귀속입니다.</li>
+  <li style="margin:0 0 8px 0;">실손보험으로 돌려받은 금액은 빼고 계산합니다. 아직 청구하지 않은 병원비가 있으면 함께 정리해 둡니다.</li>
+  <li style="margin:0 0 8px 0;">12월 31일까지 진료·검진·스케일링·안경 구입을 마쳤다면 올해 의료비에 포함됩니다.</li>
+  <li style="margin:0;">2026년 귀속분은 2027년 2월 급여분 연말정산 때 회사에 제출합니다.</li>
+</ul>
+
+<div style="background:#0B1A2B;border-radius:12px;padding:24px 26px;margin:0 0 24px 0;">
+  <p style="margin:0;font-size:16px;line-height:1.85;color:#F4F8FC;">의료비 세액공제는 병원비가 많았던 해일수록 차이가 크게 나는 항목입니다. <span style="color:#8FB4D4;font-weight:700;">한도와 공제율</span>을 먼저 따져보고, <span style="color:#8FB4D4;font-weight:700;">영수증을 빠뜨리지 않는 것</span>이 돌려받을 금액을 지키는 첫걸음입니다.</p>
+</div>
+
+<p style="font-size:13px;line-height:1.7;color:#6C7A89;margin:24px 0 0 0;border-top:1px solid #E7E9EC;padding-top:12px;"><em>정리일 2026-12-25(KST) · 2026년 귀속 기준 · 개인의 소득과 지출에 따라 공제 여부와 금액이 달라질 수 있으니 신고 전 연말정산 안내에서 한 번 더 확인하세요.</em></p>
+
+</div>
