@@ -27,7 +27,7 @@ https://raw.githubusercontent.com/pdy1124-cyber/blogspot-images/main/covers/2026
 
 ## 인포그래픽 문구 규칙
 
-숫자·기간·기관명은 해당 글 본문(주로 「30초 요약」)의 문장을 그대로 옮깁니다.
+숫자·기간·기관명은 해당 글 본문의 문장을 그대로 옮깁니다. (2026-12-31: 「30초 요약」 같은 요약 박스는 폐지 — 원칙은 `blog-backup-publisher/templates/blog-post-rules.md`)
 새 사실을 만들지 않고, 본문에 없는 내용은 넣지 않습니다.
 
 ## 생성 스크립트
